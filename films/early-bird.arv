@@ -1,0 +1,75 @@
+# Early Bird
+# A small bird has seen the sun come up, and nobody else is awake to see it.
+
+film "Early Bird" {
+  seed: 9
+}
+
+make bird {
+  moves: hops
+  size:  0.8
+  body:  blob(long: 0.5, tall: 0.42, wide: 0.4, color: mustard)
+  head:  blob(long: 0.34, tall: 0.34, wide: 0.34, color: mustard) on top of body
+  beak:  limb(long: 0.16, thick: 0.05, color: coral) on front of head
+  eyes:  eyes(size: 0.09) on front of head
+  wings: limb(long: 0.32, thick: 0.07, curl: 0.3, count: 2, color: wine) on body
+  tail:  limb(long: 0.3, thick: 0.06, curl: -0.4, color: wine) on back of body
+  legs:  limb(long: 0.24, thick: 0.035, count: 2, color: coral) under body
+}
+
+make snail {
+  moves: glides
+  size:  0.75
+  body:  slug(long: 1.2, thick: 0.2, lift: 0.5, color: mint)
+  shell: spiral(size: 0.5, turns: 2.5, color: rose) on top of body
+  eyes:  stalks(long: 0.3, eye: 0.1) on front of body
+  mouth: mouth(wide: 0.16) on front of body
+}
+
+place morning_hill {
+  sky:  dawn(sun: low, clouds: few)
+  far:  sea, headlands(2)
+  land: hill(grass: long, flowers: many)
+  wind: breeze(0.2)
+
+  pine: tree(kind: pine, age: 50) on crest
+  pip:  octopus(skin: plum) under pine
+  dot:  snail left of pip
+  kiki: bird far left of dot
+}
+
+shot sunrise for 5s {
+  camera: wide on pine, drifts toward kiki
+  dot:    dozes
+  pip:    dozes
+  kiki:   watches sky
+  at 0.8s title: "Early Bird" in sky, arrives word by word
+  at 3.4s kiki: watches dot
+}
+
+shot knock for 5s {
+  camera: medium on kiki and dot
+  dot:    dozes
+  pip:    dozes
+  kiki:   glides to dot
+  at 3.0s dot: wakes
+  at 4.0s dot: watches kiki
+}
+
+shot louder for 5s {
+  camera: medium on kiki and pip
+  pip:    dozes
+  dot:    watches pip
+  kiki:   watches pip
+  at 1.6s pip: startled
+  at 3.0s pip: watches kiki
+  at 3.8s pip: smiles
+}
+
+shot together for 4.5s {
+  camera: wide on kiki and pip
+  kiki:   watches sky
+  dot:    watches sky
+  pip:    watches sky
+  at 1.5s dot: smiles
+}

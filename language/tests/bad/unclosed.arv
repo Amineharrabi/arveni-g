@@ -1,0 +1,5 @@
+film "Open"
+place hill { oak: tree }
+shot a for 4s {
+  camera: wide on oak
+#! 3: }

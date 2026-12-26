@@ -1,0 +1,33 @@
+<!doctype html>
+<script type="module">
+// What the prototype grows for "The Hat", saved so G can prove it grows the same hill, wind and oak.
+import { rng, camera } from '/engine/core.js';
+import { readFilm } from '/engine/lang.js';
+import { makeLand, makeWind, looseLeaves, SUN, KEY } from '/engine/world/land.js';
+import { growOak } from '/engine/world/oak.js';
+const post = (path, body) => fetch(path, { method: 'POST', body });
+const every = (list, n) => list.map((x, i) => [i, x]).filter(([i]) => i % n === 0);
+try {
+  const film = readFilm(await (await fetch('/films/the-hat.arv')).text());
+  const land = makeLand(film), wind = makeWind(film), r = rng(5);
+  const ground = Array.from({ length: 400 }, () => { const x = -50 + r() * 100, z = -24 + r() * 50; return [x, z, land.height(x, z), ...land.normal(x, z)]; });
+  const base = [2.6, land.height(2.6, -1.5), -1.5], oak = growOak(film, film.place.things.oak, base);
+  const air = Array.from({ length: 200 }, () => { const p = [-20 + r() * 40, r() * 14, -10 + r() * 20], t = r() * 4; return [...p, t, wind.at(p, t)]; });
+  // Only the steady breeze: from the first gust on, G lets the wind cross the hill, which the prototype didn't
+  const poses = [0, 1.25, 3.5].map((t) => { const pose = oak.pose(t, wind); return { t, nodes: every(pose.nodes, 23), leaves: every(oak.leaves, 151).map(([i]) => [i, pose.leaf(i)]), lobes: pose.lobes.map((l) => [...l.c, l.wind]) }; });
+  const cams = [camera([6.6, 4.9, 19.4], [0.3, 6.5, -2], 40, 16 / 9), camera([5, 4.5, 15.6], [0.1, 5.7, -1.6], 40, 16 / 9)];
+  await post('/score', JSON.stringify({
+    sun: SUN, key: KEY, ground, hill: every(land.hill.P, 211).map(([i, p]) => [i, ...p, ...land.hill.N[i]]),
+    headlands: land.headlands.map((h) => ({ dist: h.dist, ridge: h.pts })),
+    strength: Array.from({ length: 18 * 48 + 1 }, (_, i) => wind.strength(i / 48)), air, scatter: land.scatter(cams, 200, 71, 6, 34),
+    oak: {
+      base, height: oak.H, trunkH: oak.trunkH, trunkR: oak.trunkR, spread: oak.spread, crown: oak.crown, nodes: oak.pos.length, leafCount: oak.leaves.length,
+      wood: every(oak.pos, 7).map(([i, p]) => [i, oak.parent[i], ...p, oak.radius[i], oak.load[i], oak.reach[i]]),
+      leaves: every(oak.leaves, 61).map(([i, l]) => [i, ...l.p, ...l.n, l.node, l.lobe, l.size, l.seed, l.depth]),
+      lobes: oak.lobes.map((l) => [...l.c, l.r, l.node]),
+    },
+    poses, loose: [3, 5.5, 8, 14.2].map((t) => ({ t, leaves: looseLeaves(film, wind, oak.crown, t).map((l) => [...l.p, l.spin, l.tilt, l.size, l.fade, l.seed]) })),
+  }));
+  await post('/done', '');
+} catch (e) { await post('/fail', `${e.stack ?? e}`); }
+</script>

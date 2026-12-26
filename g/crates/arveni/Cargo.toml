@@ -1,0 +1,10 @@
+[package]
+name = "arveni"
+description = "The arveni language: reads .arv scripts and checks them"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

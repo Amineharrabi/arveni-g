@@ -1,0 +1,39 @@
+# Everything a page can do
+film "Page" {
+  size: 1280x720
+}
+
+make bell {
+  cup:    ball(size: 0.4, of: metal, color: #c08a2a)
+  handle: bar(long: 0.2, thick: 0.04, of: wood) on top of cup
+  foot:   disc(size: 0.3, thick: 0.02, of: metal) under cup
+  cup:    swivels from -30 to 30
+}
+
+place sheet {
+  page:  page(color: #101418, margin: 80, columns: 4, gap: 24)
+  card:  panel(tall: 300, round: 24, color: #2a3540) in columns 1 to 2
+  big:   text("*1,250* rings", size: 64, weight: light) in middle of card
+  small: text("a day / and more", size: 24, line: 1.4, spacing: 2, font: serif) 20 under big
+  bell:  bell in right half
+  foot:  text("a") at left margin, at bottom margin
+  foot2: text("b") at right margin, on baseline of foot
+  line:  rule(thick: 1) 16 above foot2, at left margin
+}
+
+shot one for 3s {
+  shows: card, big, small
+  at 1s big: counts from 1000 for 1.5s
+  at 1s small: appears word by word
+}
+
+shot two for 3s {
+  shows: bell and foot
+  page:  turns snow for 0.5s
+  at 1s foot: appears, turns wine
+  at 2s bell: faces left
+}
+
+shot three for 1s {
+  shows: nothing
+}

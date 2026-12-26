@@ -1,0 +1,9 @@
+# Wide, low and in a bad mood, with two claws up
+make crab(shell: coral) {
+  size:  0.8
+  body:  blob(long: 0.5, tall: 0.32, wide: 0.9, color: shell)
+  claw:  limb(long: 0.5, thick: 0.12, curl: 1.8, count: 2, color: shell) on front of body
+  legs:  limb(long: 0.36, thick: 0.055, curl: 0.9, count: 6, color: shell) under body
+  eyes:  stalks(kind: level, long: 0.2, eye: 0.1) on top of body
+  mouth: mouth(kind: line) on front of body
+}

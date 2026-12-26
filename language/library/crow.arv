@@ -1,0 +1,11 @@
+# Small, black and up to something
+make crow(coat: ink) {
+  moves: hops
+  size:  0.6
+  body:  blob(long: 0.7, tall: 0.42, wide: 0.38, color: coat)
+  tail:  limb(long: 0.42, thick: 0.13, curl: -0.4, color: coat) on back of body
+  head:  blob(long: 0.32, tall: 0.3, wide: 0.28, color: coat) on front of body
+  beak:  limb(long: 0.3, thick: 0.08, curl: 0.3, color: #5a5148) on front of head
+  legs:  limb(long: 0.3, thick: 0.03, count: 2, color: #5a5148) under body
+  eyes:  eyes(kind: wedge, tilt: 14, color: snow) on front of head
+}

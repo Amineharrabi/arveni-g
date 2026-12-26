@@ -1,0 +1,21 @@
+#! 10: nothing far away
+#! 11: nothing far away
+#! 17: needs both
+#! 18: comma goes before "drifts"
+#! 19: can't drift
+#! 20: past themselves
+#! 21: has neither
+film "Grounds"
+place p {
+  sky:  dusk
+  air:  fog(0.4)
+  land: nothing
+  pip:  octopus
+  dot:  octopus left of pip
+}
+
+shot a for 2s { camera: over pip }
+shot b for 2s { camera: over pip on dot drifts toward dot }
+shot c for 2s { camera: tiny on pip, drifts toward dot }
+shot d for 2s { camera: over pip on pip }
+shot e for 2s { camera: long on pip }

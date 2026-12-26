@@ -1,0 +1,13 @@
+[package]
+name = "g-core"
+description = "Math, randomness, surfaces and the shared types of the G engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+
+[dev-dependencies]
+# Read decimals exactly: these tests compare every last bit
+serde_json = { workspace = true, features = ["float_roundtrip"] }

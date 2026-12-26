@@ -1,0 +1,12 @@
+# A title that would be one tiny line under a crown
+film "The Remarkable Adventures of a Very Small Octopus Who Lost a Hat and Found a Friend" { seed: 4 }
+place hill {
+  sky: dusk
+  far: sea, headlands(2)
+  oak: tree(age: 90) on crest
+  pip: octopus under oak
+}
+shot s for 4s {
+  camera: wide on oak
+  at 0.2s title: "The Remarkable Adventures of a Very Small Octopus Who Lost a Hat and Found a Friend" in sky
+}

@@ -1,0 +1,19 @@
+[package]
+name = "g-look-ink"
+description = "Brush and one red seal on rice paper"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+g-render.workspace = true
+g-draw.workspace = true
+rayon.workspace = true
+bytemuck.workspace = true
+wgpu = { version = "31", default-features = false }
+
+[dev-dependencies]
+g-world.workspace = true
+png = "0.18"

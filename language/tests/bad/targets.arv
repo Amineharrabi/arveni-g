@@ -1,0 +1,29 @@
+film "Targets"
+place hill {
+  oak: tree
+  pip: octopus
+  dot: octopus
+  hat: bowler
+}
+shot a for 4s {
+  camera: close on moon
+  pip: chases dot
+  pip: waves at oak
+  pip: watches moon
+  pip: watches
+  pip: smiles viewer
+}
+shot b for 2s {
+  camera: wide on oak, drifts toward crest
+  oak: wakes
+  cloud: smiles
+}
+#! 9: moon
+#! 10: hat
+#! 11: dot
+#! 12: viewer
+#! 13: what
+#! 14: viewer
+#! 17: crest
+#! 18: wind
+#! 19: cloud

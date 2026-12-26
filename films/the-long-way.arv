@@ -1,0 +1,55 @@
+# The Long Way
+# A caterpillar crosses the whole hill to sleep in the shade. Her hat has other plans.
+
+film "The Long Way" {
+  seed: 31
+}
+
+make caterpillar {
+  moves: glides
+  size:  0.9
+  body:  slug(long: 1.5, thick: 0.2, lift: 0.42, color: rose)
+  feet:  limb(long: 0.14, thick: 0.05, count: 6, color: mustard) under body
+  bun:   blob(long: 0.2, tall: 0.16, wide: 0.2, color: mustard) on back of body
+  eyes:  eyes(size: 0.12) on front of body
+  mouth: mouth(wide: 0.18) on front of body
+}
+
+place noon_hill {
+  sky:  day(clouds: many)
+  far:  sea, headlands(3)
+  land: hill(grass: long, flowers: many)
+  wind: breeze(0.3)
+
+  oak:  tree(kind: oak, age: 70) on crest
+  mila: caterpillar far left of oak
+  hat:  bowler(felt: red, band: snow) on mila
+}
+
+shot spotted for 5s {
+  camera: wide on oak, drifts toward mila
+  mila:   watches viewer
+  at 0.6s title: "The Long Way" in sky, arrives letter by letter
+  at 2.6s mila: watches oak
+}
+
+shot crossing for 7s {
+  camera: side on mila
+  mila:   glides to oak
+  at 3s wind: gust(0.35) for 2s
+}
+
+shot shade for 5.5s {
+  camera: close on mila
+  mila:   watches viewer
+  at 0.6s mila: smiles
+  at 2.4s mila: dozes
+}
+
+shot nap for 5.5s {
+  camera: wide on mila
+  mila:   dozes
+  at 1.2s wind: gust(0.8) for 2.5s
+  at 1.5s hat:  lifts off
+  at 2.4s hat:  tumbles downwind
+}

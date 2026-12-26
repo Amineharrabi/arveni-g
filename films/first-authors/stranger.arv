@@ -1,0 +1,47 @@
+film "The Visitor" { seed: 11 }
+
+make wisp {
+  moves: glides
+  size:  0.9
+  body:  blob(long: 0.6, tall: 0.5, wide: 0.5, color: mint)
+  eyes:  stalks on front of body
+  mouth: mouth on front of body
+  fin:   limb(long: 0.4, thick: 0.06, curl: 1, count: 3) on back of body
+}
+
+place moonlit_hill {
+  sky:   dusk(clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(grass: long, flowers: some)
+  wind:  breeze(0.2)
+  oak:   tree(kind: oak, age: 80) on crest
+  pip:   octopus under oak
+  hat:   bowler(felt: wine) on pip
+  guest: wisp right of pip
+}
+
+shot arrival for 5s {
+  camera: wide on oak, drifts toward pip
+  at 0.5s title: "Visitor" in sky, arrives letter by letter
+  at 1.0s pip: watches sky
+}
+
+shot meeting for 6s {
+  camera: medium on pip and guest
+  at 0.5s pip: watches guest
+  at 1.0s guest: glides to pip
+  at 4.0s pip: waves at guest
+}
+
+shot hello for 5s {
+  camera: close on pip and guest
+  at 0.5s guest: watches pip
+  at 1.0s guest: smiles
+  at 2.5s pip: smiles
+}
+
+shot stay for 5s {
+  camera: wide on oak
+  at 1.0s guest: dozes
+  at 3.5s pip: watches viewer
+}

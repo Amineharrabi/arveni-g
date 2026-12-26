@@ -1,0 +1,25 @@
+# Units and small words that may not be left out
+film "Small words"
+make snail { body: slug }
+place hill {
+  pip: octopus
+  dot: snail right pip
+  hat: bowler on pip
+}
+shot a for 4s {
+  at 1 pip: wakes
+  wind: gust(0.5) for 2
+  pip: waves dot
+  pip: gives hat dot
+  dot: glides pip
+  title: Hello
+  pip smiles
+}
+#! 6: Did you mean "right of"?
+#! 10: 1s
+#! 11: 2s
+#! 12: at
+#! 13: to
+#! 14: to
+#! 15: "Hello"
+#! 16: pip: smiles

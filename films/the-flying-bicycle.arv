@@ -1,0 +1,78 @@
+# An old inventor built a bicycle that can fly. One morning it goes without them.
+film "The Flying Bicycle" { seed: 5 }
+
+make wheel {
+  rim:    ring(size: 0.72, thick: 0.045, facing: left, of: wood, color: #7a4a26)
+  hub:    bar(long: 0.1, thick: 0.07, facing: left, of: metal) in middle of rim
+  spokes: bar(thick: 0.014, of: wood, color: #d9b680) from hub to rim, 12 around
+}
+
+make wing {
+  hub:   disc(size: 0.09, thick: 0.05, of: metal)
+  ribs:  bar(long: 1.25, thick: 0.028, tip: 0.4, facing: back, of: wood, color: #7a4a26) on back of hub, 6 around
+  cloth: sheet(of: cloth) across ribs
+  ribs:  fans on hub from 4 to 118
+}
+
+make flyer {
+  # Two wheels, and a frame that hangs between them
+  back:    wheel
+  front:   wheel 1.2 in front of back
+  bracket: ball(size: 0.08, of: metal) 0.46 in front of back, 0.02 below back
+  post:    bar(long: 0.6, thick: 0.045, lean: -18, of: wood) on top of bracket
+  head:    bar(long: 0.24, thick: 0.055, lean: -18, of: wood) 0.2 behind front, 0.56 above front
+  beam:    bar(thick: 0.045) from top of post to top of head
+  down:    bar(thick: 0.045, of: wood) from bracket to bottom of head
+  axles:   bar(long: 0.15, thick: 0.025, facing: left, of: metal) in middle of back
+  axle:    bar(long: 0.15, thick: 0.025, facing: left, of: metal) in middle of front
+  stays:   bar(thick: 0.026, of: wood) from top of post to left of axles, on both sides
+  chains:  bar(thick: 0.026, of: wood) from bracket to left of axles, on both sides
+  fork:    bar(thick: 0.03, of: wood) from bottom of head to left of axle, on both sides
+  saddle:  blob(long: 0.32, tall: 0.09, wide: 0.17, of: cloth, color: #8a3b2a) on top of post
+  bars:    bar(long: 0.52, thick: 0.032, facing: left, of: wood) on top of head
+  grips:   bar(long: 0.12, thick: 0.045, facing: left, of: cloth, color: #8a3b2a) on both sides of bars
+
+  # What makes it go
+  crank:   disc(size: 0.17, thick: 0.02, facing: left, of: metal) 0.05 left of bracket
+  belt:    band(thick: 0.014, wide: 0.025, of: cloth, color: #3d2a22) around crank and hub of back
+  arm:     bar(long: 0.17, thick: 0.024, facing: up, of: metal) on left of crank, 0.08 above crank
+  other:   bar(long: 0.17, thick: 0.024, facing: down, of: metal) 0.14 right of crank, 0.08 below crank
+  pedal:   box(long: 0.1, tall: 0.025, wide: 0.11, of: wood) on left of arm, 0.16 above crank
+  pedal2:  box(long: 0.1, tall: 0.025, wide: 0.11, of: wood) on right of other, 0.16 below crank
+  wings:   wing on both sides of beam
+
+  back:    turns
+  front:   turns
+  crank:   turns on bracket, drives back 2.5 times
+  wings:   hinges on beam from -14 to 34
+  back:    drives wings 0.4 times
+}
+
+place hill {
+  sky: dawn
+  wind: breeze
+  far: sea, headlands(2)
+  oak: tree(age: 120) on crest
+  flyer: flyer left of oak
+}
+
+shot morning for 4s { camera: wide on flyer }
+shot start for 4s {
+  camera: medium on flyer
+  at 0.8s flyer: turns crank
+}
+shot downhill for 5s {
+  camera: side on flyer
+  at 0s flyer: rolls left
+  at 1.2s flyer: opens ribs of wings
+}
+shot works for 3s { camera: close on crank of flyer }
+shot away for 5s {
+  camera: medium on flyer
+  at 0s flyer: flies over sea
+}
+shot sea for 6s {
+  camera: medium on flyer
+  at 0s flyer: flies left
+  at 1.5s title: "The Flying Bicycle"
+}

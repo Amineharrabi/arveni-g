@@ -1,0 +1,76 @@
+film "Two Hats" { seed: 41 }
+
+make quill {
+  moves: hops
+  size:  0.7
+  body:  blob(long: 0.6, tall: 0.55, wide: 0.55, color: teal)
+  head:  blob(long: 0.34, tall: 0.34, wide: 0.34, color: teal) on top of body
+  eyes:  eyes(size: 0.11) on front of head
+  mouth: mouth(wide: 0.14) on front of head
+  tail:  limb(long: 0.35, thick: 0.07, curl: 1.5, count: 3, color: mustard) on back of body
+  legs:  limb(long: 0.22, thick: 0.05, count: 2, color: ink) under body
+}
+
+place windy_hill {
+  sky:   dusk(sun: low, clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(flowers: some)
+  wind:  breeze(0.15)
+  birch: tree(kind: birch, age: 35) on crest
+  pip:   octopus(size: big, skin: coral) under birch
+  quill: quill right of pip
+  tall:  bowler(felt: wine, band: cream) on pip
+  wee:   bowler(felt: mustard, band: ink) on quill
+}
+
+shot gust for 6s {
+  camera:  wide on pip and quill
+  at 0.5s title: "Two Hats" in sky, arrives letter by letter
+  at 1.6s pip:   watches quill
+  at 1.6s quill: watches pip, smiles
+  at 3.2s wind:  gust(0.8) for 2s
+  at 3.6s tall:  lifts off, tumbles downwind
+  at 3.9s wee:   lifts off, tumbles downwind
+  at 4.3s pip:   startled, watches wee
+  at 4.5s quill: watches tall
+}
+
+shot first for 6s {
+  camera: side on pip
+  pip:     chases wee
+  at 2.8s pip: leaps, catches wee
+  at 4.2s pip: wears wee
+  at 5.0s pip: smiles
+}
+
+shot second for 5.5s {
+  camera: side on pip
+  at 0.5s pip:   chases tall
+  at 0.5s quill: watches pip
+  at 3.0s pip:   leaps, catches tall
+  at 3.5s quill: glides to pip
+}
+
+shot gift for 6.5s {
+  camera: medium on pip and quill
+  quill:   glides to pip
+  at 0.5s pip:   watches quill
+  at 1.8s pip:   gives tall to quill
+  at 4.6s quill: smiles
+  at 5.2s pip:   smiles
+}
+
+shot fits for 3.2s {
+  camera: close on pip and quill
+  at 0.4s quill: watches wee
+  at 0.9s pip:   watches tall
+  at 2.2s quill: watches pip
+  at 2.2s pip:   watches quill
+}
+
+shot keep for 2.8s {
+  camera: wide on pip and quill
+  at 0.3s quill: watches viewer
+  at 0.5s pip:   watches viewer
+  at 0.6s title: "Close enough" in sky, arrives word by word
+}

@@ -1,0 +1,20 @@
+film "Oops" { sede: 3 }
+place hill {
+  sky: dsuk
+  oak: tree(kidn: oak) on crest
+  pip: octopuss
+  dot: octopus(skin: corral)
+}
+shot a for 2s {
+  camera: wid on oak
+  dot: dozzes
+  dott: wakes
+}
+#! 1: Did you mean "seed"?
+#! 3: Did you mean "dusk"?
+#! 4: Did you mean "kind"?
+#! 5: Did you mean "octopus"?
+#! 6: Did you mean "coral"?
+#! 9: Did you mean "wide"?
+#! 10: Did you mean "dozes"?
+#! 11: Did you mean "dot"?

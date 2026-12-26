@@ -1,0 +1,16 @@
+film "Limits" { fps: 200 }
+place hill {
+  far: headlands(9)
+  oak: tree(age: 5000)
+  pine1: tree(kind: palm)
+}
+shot a for 2s {
+  wind: gust(3)
+  at 2.5s title: "Late"
+}
+#! 1: 60
+#! 3: 3
+#! 4: 200
+#! 5: birch
+#! 8: 1
+#! 9: 2s

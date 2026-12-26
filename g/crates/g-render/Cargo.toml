@@ -1,0 +1,19 @@
+[package]
+name = "g-render"
+description = "Draws a G world: the graphics card layer, shared light, and every look"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+g-page.workspace = true
+bytemuck.workspace = true
+rayon.workspace = true
+pollster = "1"
+wgpu = { version = "31", default-features = false, features = ["std", "wgsl", "vulkan", "metal", "dx12"] }
+
+[dev-dependencies]
+g-world.workspace = true
+png = "0.18"

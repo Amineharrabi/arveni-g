@@ -1,0 +1,13 @@
+# Green balls in a row, and all of them want to go somewhere else
+make caterpillar(skin: moss) {
+  moves: glides
+  size:  0.7
+  body:  blob(long: 0.46, tall: 0.5, wide: 0.44, color: skin)
+  two:   blob(long: 0.44, tall: 0.44, wide: 0.4, color: mint) on back of body
+  three: blob(long: 0.42, tall: 0.4, wide: 0.38, color: skin) on back of two
+  four:  blob(long: 0.4, tall: 0.34, wide: 0.34, color: mint) on back of three
+  five:  blob(long: 0.36, tall: 0.28, wide: 0.28, color: skin) on back of four
+  horns: limb(long: 0.26, thick: 0.03, curl: 0.8, count: 2, color: ink) on top of body
+  eyes:  eyes(kind: tall) on front of body
+  mouth: mouth(kind: grin) on front of body
+}

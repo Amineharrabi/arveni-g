@@ -1,0 +1,9 @@
+# A mountain that breathes. Give it a wide picture
+make whale(skin: ink) {
+  size:  2.6
+  body:  spun(outline: "0 0.95, 0.42 0.88, 0.78 0.66, 0.9 0.4, 0.82 0.14, 0.6 0", color: skin)
+  tail:  limb(long: 0.95, thick: 0.3, curl: 0.9, color: skin) on back of body
+  flukes: blob(long: 0.24, tall: 0.07, wide: 0.72, color: skin) on top of tail
+  eyes:  eyes(kind: heavy, size: 0.07, apart: 1.5) on front of body
+  mouth: mouth(kind: long) on front of body
+}

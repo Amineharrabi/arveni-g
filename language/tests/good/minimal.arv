@@ -1,0 +1,21 @@
+film "Small"
+place hill { oak: tree on crest }
+shot one for 2s { camera: wide on oak }
+#= title "Small"
+#= size [1920, 1080]
+#= fps 24
+#= seed 1
+#= dur 2
+#= place.sky.time "day"
+#= place.sky.low false
+#= place.sky.clouds "few"
+#= place.sea false
+#= place.headlands 0
+#= place.long_grass true
+#= place.breeze 0.3
+#= place.things.0.kind "tree"
+#= place.things.0.species "oak"
+#= place.things.0.age 60
+#= place.things.0.at ["on", "crest"]
+#= makes []
+#= shots.0.events []

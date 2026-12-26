@@ -1,0 +1,6 @@
+# Everything G and the prototype draw can be drawn again
+/out/
+/g/out/
+/g/target/
+__pycache__/
+/.claude/

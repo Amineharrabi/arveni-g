@@ -1,0 +1,8 @@
+# Stands beside the way and is dark until somebody lights it
+make lantern(glow: #ffd27a) {
+  foot: disc(size: 0.5, thick: 0.08, of: stone)
+  post: bar(long: 2, thick: 0.08, tip: 0.7, of: wood) on top of foot
+  arm:  bar(long: 0.5, thick: 0.05, facing: front, bend: 0.2, of: wood) on front of top of post
+  cap:  spun(outline: "0 0.12, 0.1 0.08, 0.17 0", of: metal, color: ink) under front of arm
+  lamp: ball(size: 0.24, of: light, color: glow) under cap
+}

@@ -1,0 +1,27 @@
+# Another ground, fog, the sun behind somebody, and the cameras that go with it
+#= place.land.form "dunes"
+#= place.land.of "snow"
+#= place.long_grass false
+#= place.fog 0.3
+#= place.sky.low true
+#= place.sky.behind true
+#= shots.0.camera.frame "tiny"
+#= shots.0.camera.still true
+#= shots.1.camera.frame "over"
+#= shots.1.camera.past "dot"
+#= shots.1.camera.on ["pip"]
+#= shots.2.camera.frame "low"
+#= shots.2.camera.still true
+#= shots.3.camera.frame "long"
+film "Grounds"
+place p {
+  sky:  dusk(sun: behind)
+  land: dunes(of: snow)
+  air:  fog(0.3)
+  pip:  octopus
+  dot:  octopus(skin: teal) left of pip
+}
+shot a for 2s { camera: tiny on pip }
+shot b for 2s { camera: over dot on pip }
+shot c for 2s { camera: low on pip, holds still }
+shot d for 2s { camera: long on dot }

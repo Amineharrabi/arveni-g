@@ -1,0 +1,78 @@
+film "Finders Keepers" { seed: 41 }
+
+# Nib, a magpie with an eye for a hat
+make magpie {
+  moves: hops
+  size:  0.8
+  body:  blob(long: 0.8, tall: 0.55, wide: 0.5, color: ink)
+  belly: blob(long: 0.45, tall: 0.4, wide: 0.42, color: snow) on front of body
+  neck:  limb(long: 0.3, thick: 0.14, curl: 0.3, color: ink) on top of body
+  head:  blob(long: 0.36, tall: 0.34, wide: 0.34, color: ink) on top of neck
+  eyes:  eyes(size: 0.11) on front of head
+  beak:  limb(long: 0.22, thick: 0.07, curl: 0, color: mustard) on front of head
+  mouth: mouth(wide: 0.12) on front of head
+  tail:  limb(long: 0.7, thick: 0.09, curl: 0.4, color: teal) on back of body
+  legs:  limb(long: 0.28, thick: 0.05, count: 2, color: mustard) under body
+}
+
+place hilltop {
+  sky:   dusk(clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(flowers: some)
+  wind:  breeze(0.2)
+  oak:   tree(kind: oak, age: 80) on crest
+  moe:   octopus(size: big, skin: coral) under oak
+  hat:   bowler(felt: wine, band: mustard) on moe
+  nib:   magpie far left of moe
+}
+
+# he sees it, he wants it
+shot want for 4.5s {
+  camera: wide on oak, drifts toward nib
+  at 0.6s title: "Finders Keepers" in sky, arrives word by word
+  at 1.0s moe: dozes
+  at 1.8s nib: watches hat
+  at 3.0s nib: smiles
+}
+
+# the sneak
+shot sneak for 5.5s {
+  camera: side on nib
+  at 0.5s nib: glides to moe
+}
+
+# caught in the act
+shot caught for 4s {
+  camera: close on nib and moe
+  at 0.4s moe: wakes
+  at 1.0s moe: watches nib
+  at 1.6s nib: watches sky
+  at 3.0s moe: dozes
+}
+
+# the wind has the same idea
+shot gust for 6s {
+  camera: side on moe
+  at 0.4s wind: gust(0.9) for 2s
+  at 1.0s hat:  lifts off, tumbles downwind
+  at 1.4s moe:  startled, watches hat
+  at 1.6s nib:  watches hat
+  at 2.2s moe:  chases hat
+  at 4.0s moe:  leaps, catches hat
+}
+
+# nib gives up, and that is when it happens
+shot gift for 7s {
+  camera: close on nib and moe
+  at 0.5s nib: dozes
+  at 1.4s moe: watches nib
+  at 2.2s moe: gives hat to nib
+  at 5.0s nib: wakes
+  at 5.8s nib: watches hat
+}
+
+shot keeper for 3s {
+  camera: close on nib
+  at 0.3s nib: watches viewer
+  at 1.0s nib: smiles
+}

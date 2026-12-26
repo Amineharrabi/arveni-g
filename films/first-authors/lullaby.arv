@@ -1,0 +1,47 @@
+film "Hush" { seed: 11 }
+
+make dimble {
+  size:  0.6
+  body:  slug(long: 1.0, thick: 0.25, lift: 0.4, color: sand)
+  shell: spiral(size: 0.45, turns: 2, color: plum) on top of body
+  eyes:  stalks(long: 0.25, eye: 0.09) on front of body
+  mouth: mouth(wide: 0.15) on front of body
+}
+
+place hush_hill {
+  sky:   night(moon: full, stars: many, clouds: few)
+  far:   sea, headlands(1)
+  land:  hill(grass: long, flowers: some)
+  wind:  breeze(0.1)
+  oak:   tree(kind: pine, age: 60) on crest
+  tide:  octopus(skin: teal) under oak
+  hat:   bowler(felt: wine, band: cream) on tide
+  dot:   dimble far left of tide
+}
+
+shot restless for 5s {
+  camera: wide on oak
+  at 0.5s title: "Hush" in sky, arrives letter by letter
+  at 1s dot: watches sky
+  at 2.5s tide: watches dot
+}
+
+shot sleepless for 6s {
+  camera: close on dot and tide
+  dot: watches tide
+  at 1s tide: waves at dot
+}
+
+shot gift for 6s {
+  camera: close on tide and dot
+  at 0.5s tide: gives hat to dot
+  at 3s dot: smiles
+  at 3.8s tide: smiles
+}
+
+shot lullaby for 5s {
+  camera: wide on oak
+  wind: calm
+  at 0.5s dot: dozes
+  at 2.5s tide: dozes
+}

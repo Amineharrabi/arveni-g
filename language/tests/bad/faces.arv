@@ -1,0 +1,27 @@
+#! 11: what comes closest is slit
+#! 12: is a kind of mouth
+#! 16: with tilt: -14
+#! 17: closest is grin
+#! 20: grows on snow
+#! 21: closest is fog
+#! 26: closest is low
+#! 27: holds still
+film "Faces"
+make ada { body: blob
+  eyes:  eyes(kind: cat) on front of body
+  mouth: grin on front of body
+}
+make bo {
+  body:  blob
+  eyes:  eyes(kind: sad) on front of body
+  mouth: mouth(kind: smile) on front of body
+}
+place p {
+  land: flat(of: snow, flowers: many)
+  air:  mist
+  a:    ada
+  b:    bo
+}
+
+shot s for 2s { camera: hero on a }
+shot t for 2s { camera: medium on b, static }

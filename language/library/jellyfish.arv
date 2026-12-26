@@ -1,0 +1,9 @@
+# A bell of glass that walks on threads
+make jellyfish(skin: rose) {
+  moves: glides
+  size:  1.2
+  body:  spun(outline: "0 0.72, 0.26 0.67, 0.44 0.52, 0.5 0.32, 0.46 0.16, 0.5 0.06, 0.4 0.02", color: skin)
+  arms:  arms(count: 12, long: 0.95, thick: 0.05) under body
+  eyes:  eyes(kind: line, apart: 0.6) on front of body
+  mouth: mouth(kind: small) on front of body
+}

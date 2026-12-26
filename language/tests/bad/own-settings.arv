@@ -1,0 +1,27 @@
+film "Settings"
+make lamp(glow: gold, coral, wide: huge) {
+  shade: ball(color: glow, of: light)
+}
+make table {
+  top: disc(size: 0.8, of: wood)
+}
+make vase {
+  body: spun(outline: "0.1")
+}
+place room {
+  a: lamp(glow: 3)
+  b: lamp(gloww: red)
+  c: table(color: red)
+  d: octopus(size: huge)
+  e: table(size: 900)
+}
+shot one for 2s { a: dims }
+#! 2: gold
+#! 2: name and a value
+#! 2: huge
+#! 9: from top to bottom
+#! 12: no color 3
+#! 13: Did you mean "glow"?
+#! 14: first line of its block
+#! 15: small or big
+#! 16: 900

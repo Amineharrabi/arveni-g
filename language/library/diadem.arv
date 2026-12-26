@@ -1,0 +1,7 @@
+# For whoever finds it
+make diadem(gold: mustard) {
+  moves:  tumbles
+  band:   spun(outline: "0.25 0.1, 0.24 0.05, 0.25 0", of: metal, color: gold)
+  points: bar(long: 0.16, thick: 0.07, tip: 0.1, of: metal, color: gold) 0.235 in front of band, 0.1 above band, 8 around
+  gems:   ball(size: 0.055, of: glass, color: wine) 0.235 in front of band, 0.19 above band, 8 around
+}

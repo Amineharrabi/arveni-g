@@ -1,0 +1,12 @@
+# White and red, with a light that turns
+make lighthouse(paint: coral) {
+  size:  2.2
+  one:   spun(outline: "0.4 0.5, 0.46 0", of: stone, color: snow)
+  two:   spun(outline: "0.35 0.5, 0.4 0", of: stone, color: paint) on top of one
+  three: spun(outline: "0.3 0.5, 0.35 0", of: stone, color: snow) on top of two
+  four:  spun(outline: "0.26 0.4, 0.3 0", of: stone, color: paint) on top of three
+  rail:  disc(size: 0.74, thick: 0.05, of: metal, color: ink) on top of four
+  lamp:  ball(size: 0.3, of: light) on top of rail
+  posts: bar(long: 0.34, thick: 0.025, of: metal, color: ink) on top of rail, 6 around
+  roof:  spun(outline: "0 0.26, 0.1 0.2, 0.32 0", of: metal, color: paint) 0.37 above rail
+}

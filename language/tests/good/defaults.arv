@@ -1,0 +1,43 @@
+# Everything that may be left out, and spaces wherever they don't matter
+film "Plain" { }
+make bug { body: blob()   # the only part
+}
+
+place a-b_1 {
+
+  sky:dusk
+  far:headlands
+  land : hill( )
+  wind: breeze
+  _x: tree ( age : 10.5 ) far right of rob
+	rob: bug
+}
+shot a for 0.5s {
+  camera: close , drifts toward rob
+  title: "a # isn't a comment, and } closes nothing"
+  wind: calm
+}
+shot b for 1.25s {
+  at 0.25s wind: breeze
+  at 0.75s wind: gust
+}
+#= title "Plain"
+#= dur 1.75
+#= makes.0 {"name": "bug", "moves": "glides", "size": 1, "parts": [{"name": "body", "shape": "blob", "long": 0.6, "tall": 0.5, "wide": 0.5, "on": null, "color": {"name": "coral", "rgb": [0.9333333333333333, 0.41568627450980394, 0.30196078431372547]}}]}
+#= place.name "a-b_1"
+#= place.sky.time "dusk"
+#= place.sky.low true
+#= place.headlands 2
+#= place.long_grass true
+#= place.flowers "none"
+#= place.breeze 0.3
+#= place.things.0.age 10.5
+#= place.things.0.at ["farrightof", "rob"]
+#= shots.0.camera {"frame": "close", "on": ["_x"], "drifts_toward": "rob"}
+#= shots.0.events.0 {"t": 0, "who": "title", "do": "title", "text": "a # isn't a comment, and } closes nothing", "by_word": false}
+#= shots.0.events.1 {"t": 0, "who": "wind", "do": "breeze", "power": 0.05}
+#= shots.1.camera.on ["_x"]
+#= shots.1.camera.drifts_toward null
+#= shots.1.events.0.power 0.3
+#= shots.1.events.1.power 0.7
+#= shots.1.events.1.dur 0.5

@@ -1,0 +1,41 @@
+# Promo
+# A design sketch for the "I'd actually use this" half of the plan.
+# It uses words the prototype does not know yet: panel, chart, logo.
+
+film "Meet arveni" {
+  size: 1920x1080
+  fps: 24
+  seed: 4
+}
+
+place hill_by_the_sea {
+  sky:  dusk(sun: low, clouds: few)
+  far:  sea, headlands(3)
+  land: hill(grass: long, flowers: some)
+  wind: breeze(0.3) toward sun
+  oak:  tree(kind: oak, age: 60) on crest
+}
+
+shot hook for 4s {
+  camera: wide on oak, drifts toward oak
+  at 0.4s title: "Describe a world." in sky, arrives word by word
+}
+
+shot script for 5s {
+  camera: medium on oak
+  code: panel(from: "films/the-hat.arv", lines: 12-20) beside oak
+  at 1.5s code: highlights line 18
+  at 2.0s oak:  grows from seed for 2.5s
+}
+
+shot numbers for 4s {
+  camera: medium on bars
+  bars: chart(kind: bar, data: "data/looks.csv") standing on hill
+  at 0.5s bars: rise one by one
+}
+
+shot close for 2.5s {
+  camera: wide on oak
+  mark: logo(file: "brand/arveni.svg") in sky
+  at 0.6s title: "One script. Every look." under mark
+}

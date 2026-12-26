@@ -1,0 +1,17 @@
+# Somebody without hands gets a hat only as a gift, so the message must not tell them to catch it
+film "A gift, please"
+make snail {
+  body: slug
+  eyes: stalks on front of body
+}
+place hill {
+  pip: octopus
+  dot: snail beside pip
+  hat: bowler
+}
+shot a for 4s {
+  dot: wears hat
+  at 1s pip: wears hat
+}
+#! 13: pip: leaps, catches hat
+#! 14: pip: catches hat

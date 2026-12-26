@@ -1,0 +1,35 @@
+film "The Loan" { seed: 7 }
+
+make hermit {
+  size:  0.9
+  body:  spiral(size: 0.9, turns: 2, color: plum)
+  eyes:  stalks(kind: slit, long: 0.24, color: mint) on front of body
+  mouth: mouth(kind: small) on front of body
+}
+make keeper {
+  body:  spun(outline: "0 1.1, 0.22 1.02, 0.3 0.8, 0.22 0.5, 0.36 0.16, 0.3 0", color: ink)
+  arms:  arms(count: 6, long: 0.7, thick: 0.1) under body
+  eyes:  eyes(kind: heavy) on front of body
+  mouth: mouth on front of body
+}
+
+place nowhere {
+  land:   nothing(color: mustard)
+  wind:   calm
+  keeper: keeper on crest
+  hat:    bowler(felt: wine) on keeper
+  hermit: hermit far left of keeper
+}
+
+shot ask for 5s {
+  camera: over keeper on hermit
+  hermit: glides to keeper
+  at 0.5s keeper: watches hermit
+  at 3s   hermit: watches hat
+}
+
+shot lend for 5s {
+  camera: close on hermit and keeper
+  at 0.5s keeper: gives hat to hermit
+  at 3.5s hermit: smiles, watches viewer
+}

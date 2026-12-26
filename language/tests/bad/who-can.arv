@@ -1,0 +1,17 @@
+film "Who can"
+make stone { rock: blob }
+place hill {
+  oak: tree
+  s: stone
+  hat: bowler
+}
+shot a for 2s {
+  oak: waves at s
+  s: watches oak
+  s: smiles
+  hat: dozes
+}
+#! 9: wind
+#! 10: eyes
+#! 11: mouth
+#! 12: lifts

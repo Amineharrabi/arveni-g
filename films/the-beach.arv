@@ -1,0 +1,60 @@
+film "Beach" { seed: 4 }
+
+# A crab-like thing on ten thin arms, with eyes on stalks
+make scuttler {
+  shell: blob(long: 0.5, tall: 0.28, wide: 0.75, color: red)
+  legs:  arms(count: 10, long: 0.7, thick: 0.07) under shell
+  look:  stalks(long: 0.16, eye: 0.07) on top of shell
+  mouth: mouth(wide: 0.16) on front of shell
+}
+# A bell with five fat arms and a shell on its back
+make bellboy {
+  bell:  spun(outline: "0 0.95, 0.16 0.9, 0.24 0.6, 0.32 0.3, 0.44 0.05, 0.4 0", color: teal)
+  feet:  arms(count: 5, long: 0.9, thick: 0.3, suckers: some, color: mint) under bell
+  dots:  spots(count: 14, size: 0.05, color: cream) on bell
+  eyes:  eyes(size: 0.12) on front of bell
+  mouth: mouth on front of bell
+  house: spiral(size: 0.5, turns: 2.5, color: sand) on back of bell
+}
+# A round one without arms
+make pear {
+  body:  spun(outline: "0 0.9, 0.14 0.84, 0.18 0.6, 0.34 0.3, 0.3 0.05, 0.15 0", color: mustard)
+  spots: spots(count: 16, size: 0.05) on body
+  eyes:  eyes(size: 0.1) on front of body
+  mouth: mouth on front of body
+  leaf:  limb(long: 0.25, thick: 0.05, curl: 1, color: moss) on top of body
+}
+make straw_hat {
+  moves: tumbles
+  brim:  spun(outline: "0.2 0, 0.35 0, 0.52 0.01", curl: 0.04, of: cloth, color: sand)
+  crown: spun(outline: "0 0.17, 0.15 0.165, 0.2 0.12, 0.22 0", of: cloth, color: sand) in middle of brim
+  band:  spun(outline: "0.225 0.07, 0.232 0.03, 0.233 0.005", of: cloth, color: red) in middle of brim
+}
+make umbrella {
+  moves: tumbles
+  stick: bar(long: 0.8, thick: 0.025, of: wood, color: wine)
+  roof:  spun(outline: "0 0.24, 0.25 0.2, 0.42 0.09, 0.5 0", of: cloth, color: rose) on top of stick
+  grip:  ball(size: 0.07, of: wood) on bottom of stick
+}
+place beach {
+  sky: day
+  wind: breeze(0.6)
+  oak:  tree(kind: birch, age: 30) on crest
+  claw: scuttler left of oak
+  ding: bellboy right of claw
+  pip:  pear right of ding
+  cap:  straw_hat on ding
+  sun:  umbrella far left of claw
+  top:  bowler(felt: moss, band: rose) on claw
+}
+shot all for 4s { camera: wide on ding
+  at 0.5s claw: waves at ding
+  at 1s ding: smiles }
+shot near for 4s { camera: medium on ding and pip
+  at 0.3s ding: gives cap to pip
+}
+shot off for 6s { camera: side on claw
+  sun: lifts off, tumbles downwind
+  at 0.5s claw: chases sun
+  at 3s claw: leaps, catches sun
+}

@@ -1,0 +1,49 @@
+film "Lantern Tide" { seed: 41 }
+
+make dune_snail {
+  size:  0.7
+  body:  slug(long: 1.0, thick: 0.25, lift: 0.4, color: sand)
+  shell: spiral(size: 0.45, turns: 2, color: teal) on top of body
+  eyes:  stalks on front of body
+  mouth: mouth on front of body
+}
+
+place harbour {
+  sky:  dusk(sun: low, clouds: few)
+  far:  sea, headlands(2)
+  land: hill(grass: short, flowers: some)
+  wind: breeze(0.2)
+  pine: tree(kind: pine, age: 50) on crest
+  pip:  octopus(skin: coral) under pine
+  hat:  bowler(felt: wine) on pip
+  dot:  dune_snail left of pip
+}
+
+shot open for 4s {
+  camera: wide on pine
+  at 0.5s title: "Lantern Tide" in sky, arrives word by word
+  at 1.5s pip: watches sky
+}
+
+shot reach for 4s {
+  camera: medium on pip and dot
+  at 0.5s dot: glides to pip
+  at 2.8s pip: watches dot
+}
+
+shot loss for 6s {
+  camera: side on pip
+  at 0.5s wind: gust(0.8) for 2s
+  at 1.0s hat: lifts off, tumbles downwind
+  at 1.5s pip: startled, watches hat
+  at 2.5s pip: chases hat
+  at 4.5s pip: leaps, catches hat
+}
+
+shot gift for 6s {
+  camera: close on pip and dot
+  at 0.5s dot: watches hat
+  at 1.5s pip: gives hat to dot
+  at 5.0s dot: smiles
+  at 5.2s pip: smiles
+}

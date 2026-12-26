@@ -1,0 +1,54 @@
+# Halo: a folding desk lamp. Every length on the page is a pixel, every length of the lamp a meter.
+
+film "Halo" {
+  size: 1920x1080
+  fps:  24
+}
+
+make halo {
+  base:  disc(size: 0.2, thick: 0.03, of: metal, color: #14171F)
+  lower: bar(long: 0.42, thick: 0.014, of: metal, color: #14171F) on top of base
+  upper: bar(long: 0.4, thick: 0.012, of: metal, color: #14171F) on top of lower
+  ring:  ring(size: 0.2, thick: 0.02, of: light, color: #FFB43A) on top of upper
+  lower: hinges from 78 to 18
+  upper: hinges from -170 to -62
+  ring:  hinges from 0 to -75
+}
+
+place paper {
+  page:   page(color: #F6F1E7, margin: 120, columns: 6, gap: 40)
+  lamp:   halo in right half
+
+  head:   text("Light that / folds away.", size: 112, line: 1.05, weight: bold, color: #14171F) at left margin
+
+  hours:  text("38 h", size: 72, weight: bold, color: #14171F) in column 1
+  grams:  text("410 g", size: 72, weight: bold, color: #14171F) in column 2, on baseline of hours
+  joints: text("2 joints", size: 72, weight: bold, color: #14171F) in column 3, on baseline of hours
+  life:   text("battery life", size: 32, color: #14171F) in column 1, 28 under hours
+  weight: text("total weight", size: 32, color: #14171F) in column 2, on baseline of life
+  screws: text("no screws", size: 32, color: #14171F) in column 3, on baseline of life
+
+  mark:   text("halo", size: 260, weight: bold, spacing: 4, color: #F6F1E7) in middle
+  price:  text("*129* EUR", size: 64, weight: light, color: #F6F1E7) 48 under mark
+  site:   text("halo.example", size: 32, color: #F6F1E7) at left margin, at bottom margin
+  ships:  text("Ships in March", size: 32, color: #F6F1E7) at right margin, on baseline of site
+  line:   rule(thick: 2, color: #F6F1E7) 28 above site
+}
+
+shot folded for 3s {
+  shows: lamp, head
+}
+
+shot features for 4s {
+  shows: lamp, hours, grams, joints, life, weight, screws
+  lamp:         opens lower for 1.4s, opens upper for 1.6s, opens ring for 1.6s
+  at 1.2s lamp: lights ring
+  at 0.6s hours: appears, counts from 0 for 1.5s
+  at 0.8s grams: appears, counts from 0 for 1.5s
+  at 1s joints: appears, counts from 0 for 1.5s
+}
+
+shot price for 5s {
+  shows: mark, price, site, ships, line
+  page:  turns #14171F for 0.6s
+}

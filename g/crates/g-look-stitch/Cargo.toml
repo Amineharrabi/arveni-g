@@ -1,0 +1,18 @@
+[package]
+name = "g-look-stitch"
+description = "Embroidery: every mark is a thread that goes into the cloth and comes out of it again"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+g-render.workspace = true
+g-draw.workspace = true
+bytemuck.workspace = true
+rayon.workspace = true
+wgpu = { version = "31", default-features = false }
+
+[dev-dependencies]
+g-world.workspace = true

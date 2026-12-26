@@ -1,0 +1,81 @@
+# Pip does not want the day to end. Old Olm has to go home to her birch.
+# Pip gives her the hat, lets her go, and sleeps; Olm stays awake until Pip does.
+
+film "Until Morning" { seed: 41 }
+
+# An old, slow traveller. She has stood still so often that a flower grows on her back.
+make wanderer {
+  moves:  glides
+  size:   1.3
+  body:   slug(long: 1.5, thick: 0.34, lift: 0.8, color: teal)
+  shell:  blob(long: 0.9, tall: 0.55, wide: 0.8, color: mustard) on top of body
+  stem:   limb(long: 0.32, thick: 0.03, curl: 0.4, color: teal) on top of shell
+  flower: blob(long: 0.16, tall: 0.12, wide: 0.16, color: cream) on top of stem
+  tail:   limb(long: 0.35, thick: 0.1, curl: 0.6, color: teal) on back of body
+  eyes:   eyes(size: 0.12) on front of body
+  mouth:  mouth(wide: 0.22) on front of body
+}
+
+place last_hill {
+  sky:   dusk(sun: low, clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(grass: long, flowers: some)
+  wind:  breeze(0.12)
+  oak:   tree(kind: oak, age: 110) on crest
+  birch: tree(kind: birch, age: 45) far right of oak
+  pip:   octopus(size: small, skin: coral) under oak
+  hat:   bowler(felt: wine, band: cream) on pip
+  olm:   wanderer right of pip
+}
+
+# Two friends watch the light go. The evening wind takes the title with it.
+shot evening for 4.8s {
+  camera: wide on oak, drifts toward pip
+  pip:    watches sky
+  olm:    watches sky
+  at 0.6s title: "Until Morning" in sky, arrives letter by letter
+  at 3.2s wind:  gust(0.45) for 1.5s
+}
+
+# Olm looks toward home. Pip sees her look, looks there too, and understands.
+shot homeward for 4.4s {
+  camera: medium on pip and olm
+  at 0.5s olm: watches birch
+  at 1.3s pip: watches olm
+  at 2.3s pip: watches birch
+  at 3.3s olm: watches pip
+}
+
+# Pip cannot keep her, so Pip gives her something to keep.
+shot gift for 6s {
+  camera: close on pip and olm
+  pip:    watches olm
+  at 1s   pip: gives hat to olm
+  at 1.5s olm: watches hat
+  at 4s   olm: smiles
+  at 4.7s pip: smiles
+}
+
+# She goes, as slowly as she can.
+shot leaving for 6s {
+  camera: medium on pip, drifts toward olm
+  at 0.4s olm: glides to birch
+  at 1.4s pip: waves at olm
+  at 3.2s pip: watches olm
+}
+
+# Pip fights sleep for a moment, and then does not have to.
+shot letting_go for 4s {
+  camera: close on pip
+  pip:    watches olm
+  at 0.7s pip: smiles
+  at 2s   pip: dozes
+}
+
+# Two trees, two friends, one hill. Olm sleeps only once Pip is asleep.
+shot goodnight for 4.6s {
+  camera: wide on pip and olm
+  wind:   calm
+  olm:    watches pip
+  at 1.6s olm: dozes
+}

@@ -1,0 +1,58 @@
+# Two octopuses and a snail with three hats: waving, giving near and far, wearing, dozing
+film "Friends" { seed: 9 }
+make snail {
+  moves: glides
+  size: 0.8
+  body: slug(long: 1.2, thick: 0.2, lift: 0.5, color: mustard)
+  shell: spiral(size: 0.5, turns: 2.5, color: teal) on top of body
+  eyes: stalks(long: 0.3, eye: 0.1) on front of body
+  mouth: mouth(wide: 0.16) on front of body
+}
+place shore {
+  sky: dawn
+  far: sea, headlands(2)
+  land: hill(grass: long, flowers: some)
+  wind: breeze(0.2)
+  pine: tree(kind: pine) on crest
+  birch: tree(kind: birch) far left of pine
+  max: octopus(size: big, skin: teal) under pine
+  pip: octopus left of max
+  dot: snail right of max
+  top: bowler(felt: red) on max
+  old: bowler(felt: moss, band: rose) in front of pip
+}
+shot hello for 4s {
+  camera: wide on pine
+  pip: watches max
+  at 1s pip: waves at max
+  at 2s max: waves at dot
+  dot: watches max
+}
+shot wear for 5.5s {
+  camera: medium on pip
+  pip: watches old
+  at 1s pip: chases old
+  at 1.6s pip: leaps, catches old
+  at 3s pip: wears old
+  at 4.2s pip: smiles, watches viewer
+}
+shot toss for 6s {
+  camera: medium on pip and dot
+  dot: watches pip
+  at 1s pip: gives old to dot
+  at 4s dot: smiles
+  at 4.4s pip: waves at dot
+}
+shot near for 6s {
+  camera: close on max and pip
+  max: watches pip
+  at 1s max: gives top to pip
+  at 4s pip: smiles
+  at 4.2s max: smiles
+}
+shot nap for 4s {
+  camera: medium on max
+  max: dozes
+  pip: watches max
+  at 2.4s max: wakes, startled
+}

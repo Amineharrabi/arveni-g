@@ -1,0 +1,81 @@
+film "The Old One" { seed: 41 }
+
+# Burr: a very small, very slow snail who carries moss home
+make snail {
+  size:  0.7
+  body:  slug(long: 1.1, thick: 0.22, lift: 0.5, color: sand)
+  shell: spiral(size: 0.55, turns: 3, color: moss) on top of body
+  eyes:  stalks(long: 0.35, eye: 0.11) on front of body
+  mouth: mouth(wide: 0.16) on front of body
+}
+
+# Tansy: a long-necked hopping bird
+make hopper {
+  moves: hops
+  size:  0.9
+  body:  blob(long: 0.7, tall: 0.55, wide: 0.5, color: sky)
+  neck:  limb(long: 0.7, thick: 0.07, curl: 0.6) on top of body
+  head:  blob(long: 0.34, tall: 0.28, wide: 0.28) on top of neck
+  eyes:  eyes(size: 0.09) on front of head
+  mouth: mouth(wide: 0.1) on front of head
+  tail:  limb(long: 0.4, thick: 0.09, curl: 1, color: plum) on back of body
+  legs:  limb(long: 0.55, thick: 0.04, count: 2, color: ink) under body
+}
+
+place old_hill {
+  sky:   dusk(sun: low, clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(grass: long, flowers: some)
+  wind:  breeze(0.2)
+  oak:   tree(kind: oak, age: 200) on crest
+  pip:   octopus(size: small, skin: coral) under oak
+  hat:   bowler(felt: wine) on pip
+  tansy: hopper right of pip
+  burr:  snail far left of oak
+}
+
+shot evening for 5s {
+  camera: wide on oak
+  at 0.5s title: "The Old One" in sky, arrives word by word
+  pip:    watches oak
+  tansy:  watches oak
+  at 1s burr: glides to oak
+}
+
+shot arriving for 5s {
+  camera: medium on oak and burr
+  at 0.5s pip:   watches burr
+  at 1.0s tansy: watches burr
+  at 3.0s burr:  smiles, watches oak
+  at 3.5s tansy: smiles
+}
+
+shot gust for 6s {
+  camera: side on pip
+  at 0.5s wind:  gust(0.8) for 2s
+  at 1.2s hat:   lifts off, tumbles downwind
+  at 1.5s pip:   startled, watches hat
+  at 1.8s tansy: watches hat
+  at 2.1s pip:   chases hat
+  at 3.3s pip:   leaps, catches hat
+}
+
+shot gift for 6s {
+  camera: close on pip and burr
+  burr:    watches hat
+  at 0.3s burr: glides to pip
+  at 0.5s pip:  watches burr
+  at 2.5s pip:  gives hat to burr
+  at 5.0s burr: smiles
+  at 5.2s pip:  smiles
+}
+
+shot night_watch for 6s {
+  camera: wide on oak
+  at 0.5s burr:  glides to oak
+  at 0.8s tansy: glides to oak
+  at 1.0s pip:   watches oak
+  at 3.5s burr:  dozes
+  at 4.0s tansy: dozes
+  at 4.5s pip:   watches viewer
+}

@@ -1,0 +1,44 @@
+film "Maker"
+make snail {
+  moves: glides
+  size:  0.7
+  body:  slug(long: 1.1, color: sand)
+  shell: spiral(turns: 3, color: plum) on top of body
+  bump:  blob on shell
+  eyes:  stalks on front of body
+  mouth: mouth on front of body
+  tail:  limb(curl: -1) on back of body
+  foot:  limb(count: 4) under body
+}
+place hill {
+  dot: snail
+}
+shot a for 3s {
+  camera: medium on dot, drifts toward dot
+  dot: dozes
+  at 1s dot: wakes, smiles, watches viewer
+  at 2s dot: watches sky
+}
+#= makes.0.name "snail"
+#= makes.0.moves "glides"
+#= makes.0.size 0.7
+#= makes.0.parts.0.shape "slug"
+#= makes.0.parts.0.long 1.1
+#= makes.0.parts.0.thick 0.2
+#= makes.0.parts.0.on null
+#= makes.0.parts.0.color.name "sand"
+#= makes.0.parts.1.on ["body", "top"]
+#= makes.0.parts.2.on ["shell", "middle"]
+#= makes.0.parts.2.color null
+#= makes.0.parts.3.on ["body", "front"]
+#= makes.0.parts.5.on ["body", "back"]
+#= makes.0.parts.5.curl -1
+#= makes.0.parts.6.on ["body", "under"]
+#= makes.0.parts.6.count 4
+#= place.things.0.kind "made"
+#= place.things.0.make "snail"
+#= shots.0.camera.drifts_toward "dot"
+#= shots.0.events.1.do "wake"
+#= shots.0.events.2.do "smile"
+#= shots.0.events.3.target "viewer"
+#= shots.0.events.4.target "sky"

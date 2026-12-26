@@ -1,0 +1,17 @@
+[package]
+name = "g-look-vector"
+description = "Flat modern illustration"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+g-render.workspace = true
+bytemuck.workspace = true
+rayon.workspace = true
+wgpu = { version = "31", default-features = false }
+
+[dev-dependencies]
+g-world.workspace = true

@@ -1,0 +1,34 @@
+# What was hard to see once: a neck that is a limb, a long title, and a skin in the color of the tree behind it
+film "The Remarkable Adventures of a Very Small Octopus Who Lost a Hat and Found a Friend" { seed: 4 }
+make heron {
+  moves: hops
+  body:  blob(long: 0.7, tall: 0.55, wide: 0.5, color: sky)
+  neck:  limb(long: 0.7, thick: 0.1, curl: 0.4) on front of body
+  head:  blob(long: 0.34, tall: 0.28, wide: 0.28) on top of neck
+  eyes:  eyes(size: 0.1) on front of head
+  beak:  limb(long: 0.2, thick: 0.05, color: mustard) on front of head
+  wings: limb(long: 0.4, thick: 0.08, count: 2, color: wine) on body
+  legs:  limb(long: 0.4, thick: 0.05, count: 2, color: ink) under body
+}
+place hill {
+  sky: night
+  far: sea, headlands(2)
+  land: hill(flowers: some)
+  fir: tree(kind: pine, age: 60) on crest
+  oak: tree(age: 90) far right of fir
+  ash: tree(kind: birch) far left of fir
+  pip: octopus(skin: teal) in front of fir
+  hal: heron left of oak
+  hat: bowler on pip
+}
+shot whole for 4s {
+  camera: wide on oak
+  at 0.2s title: "The Remarkable Adventures of a Very Small Octopus Who Lost a Hat and Found a Friend" in sky, arrives word by word
+}
+shot near for 4s {
+  camera: medium on pip, drifts toward hal
+  at 1s pip: watches hal
+}
+shot feet for 4s {
+  camera: medium on hal, drifts toward ash
+}

@@ -1,0 +1,29 @@
+film "More hat trouble"
+place hill {
+  pip: octopus
+  dot: octopus beside pip
+  hat: bowler on pip
+  cap: bowler
+}
+shot a for 4s {
+  dot: wears cap
+  at 1s dot: gives cap to pip
+  at 2s dot: catches cap
+  at 3s pip: catches cap
+}
+shot b for 4s {
+  cap: tumbles
+  at 1s pip: wears hat
+  at 2s dot: wears hat
+  at 3s dot: wears cap
+}
+shot c for 2s {
+  pip: gives hat to dot
+}
+#! 9: catches cap
+#! 10: loose
+#! 12: dot
+#! 15: lifts
+#! 16: already
+#! 17: pip
+#! 21: cap

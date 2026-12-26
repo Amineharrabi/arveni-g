@@ -1,0 +1,255 @@
+film "Halo"
+
+# The lamp. The neck is a slug: asleep it lies low, awake it stands up.
+# That is the only bend in the language, so sleep is "folded" and waking is "unfolds".
+make lamp {
+  neck:  slug(long: 0.5, thick: 0.05, lift: 1.5, color: ink)
+  heel:  blob(long: 0.4, tall: 0.08, wide: 0.4) on back of neck
+  base:  blob(long: 0.9, tall: 0.16, wide: 0.9) under heel
+  stage: blob(long: 4, tall: 0.24, wide: 4, color: cream) under base
+  arm:   limb(long: 0.7, thick: 0.05, curl: 0) on front of neck
+  hub:   blob(long: 0.05, tall: 0.05, wide: 0.05) on top of arm
+  low1:  limb(long: 0.84, thick: 0.05, curl: 3) on front of hub
+  low2:  limb(long: 0.84, thick: 0.05, curl: 3) on back of hub
+  spoke: limb(long: 0.54, thick: 0.01, curl: 0) on top of hub
+  cap:   blob(long: 0.05, tall: 0.05, wide: 0.05) on top of spoke
+  top1:  limb(long: 0.3, thick: 0.035, curl: -0.1) on front of cap
+  top2:  limb(long: 0.3, thick: 0.035, curl: -0.1) on back of cap
+  eyes:  eyes(size: 0.02, apart: 0.1) on front of neck
+}
+
+# The same lamp with an amber ring. Cutting to it switches the light on.
+make lamp_lit {
+  neck:  slug(long: 0.5, thick: 0.05, lift: 1.5, color: ink)
+  heel:  blob(long: 0.4, tall: 0.08, wide: 0.4) on back of neck
+  base:  blob(long: 0.9, tall: 0.16, wide: 0.9) under heel
+  stage: blob(long: 4, tall: 0.24, wide: 4, color: cream) under base
+  arm:   limb(long: 0.7, thick: 0.05, curl: 0) on front of neck
+  hub:   blob(long: 0.05, tall: 0.05, wide: 0.05) on top of arm
+  low1:  limb(long: 0.84, thick: 0.08, curl: 3, color: mustard) on front of hub
+  low2:  limb(long: 0.84, thick: 0.08, curl: 3, color: mustard) on back of hub
+  spoke: limb(long: 0.54, thick: 0.01, curl: 0, color: ink) on top of hub
+  cap:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: mustard) on top of spoke
+  top1:  limb(long: 0.3, thick: 0.05, curl: -0.1) on front of cap
+  top2:  limb(long: 0.3, thick: 0.05, curl: -0.1) on back of cap
+  eyes:  eyes(size: 0.02, apart: 0.1) on front of neck
+}
+
+make ink_wall {
+  size: 3
+  sheet: blob(long: 0.1, tall: 4, wide: 4, color: ink)
+}
+make ink_floor {
+  size: 3
+  sheet: blob(long: 4, tall: 0.1, wide: 4, color: ink)
+}
+
+# "halo", "129 EUR" and the thin line, bent out of arms, on a slab of ink.
+# Front is left. The post stands 1.3 right of the page centre. A ruler of length 2x ends exactly x further left:
+# there is no other way to say how far apart two parts are. The rulers hide inside the line.
+make mark {
+  heel:  blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink)
+  slab1: blob(long: 4, tall: 0.8, wide: 4) on top of heel
+  low1:  blob(long: 2.6, tall: 0.05, wide: 0.05) on top of heel
+  low2:  blob(long: 0.05, tall: 0.05, wide: 0.05) on front of low1
+  slab2: blob(long: 4, tall: 0.8, wide: 4) on top of low2
+  low3:  blob(long: 3.4, tall: 0.05, wide: 0.05) on top of low2
+  low4:  blob(long: 0.05, tall: 0.05, wide: 0.05) on front of low3
+  slab3: blob(long: 4, tall: 0.8, wide: 4) on top of low4
+  post:  blob(long: 0.05, tall: 0.9, wide: 0.05) on top of heel
+  half:  blob(long: 2.6, tall: 0.05, wide: 0.05) on top of post
+  mid:   blob(long: 0.05, tall: 0.05, wide: 0.05) on front of half
+  line:  blob(long: 4, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  # h a l o
+  har:   blob(long: 2.135, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  hak:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of har
+  hau:   limb(long: 0.57, thick: 0.01, curl: 0) on top of hak
+  ha:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of hau
+  ha1:   limb(long: 0.66, thick: 0.07, curl: 0, color: cream) on top of ha
+  ha2:   limb(long: 0.72, thick: 0.07, curl: -3, color: cream) on top of ha
+  hbr:   blob(long: 1.195, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  hbk:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of hbr
+  hbu:   limb(long: 0.57, thick: 0.01, curl: 0) on top of hbk
+  hb:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of hbu
+  hb1:   limb(long: 0.26, thick: 0.07, curl: 0, color: cream) on top of hb
+  rar:   blob(long: 0.305, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  rak:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of rar
+  rau:   limb(long: 0.57, thick: 0.01, curl: 0) on top of rak
+  ra:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of rau
+  ra1:   limb(long: 0.5, thick: 0.07, curl: 3, color: cream) on front of ra
+  ra2:   limb(long: 0.5, thick: 0.07, curl: 3, color: cream) on back of ra
+  ra3:   limb(long: 0.32, thick: 0.01, curl: 0) on top of ra
+  ra4:   blob(long: 0.05, tall: 0.05, wide: 0.05) on top of ra3
+  ra5:   limb(long: 0.3, thick: 0.06, curl: -0.1, color: cream) on front of ra4
+  ra6:   limb(long: 0.3, thick: 0.06, curl: -0.1, color: cream) on back of ra4
+  sar:   blob(long: 2.285, tall: 0.05, wide: 0.05, color: ink) on top of post
+  sak:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of sar
+  sau:   limb(long: 0.62, thick: 0.01, curl: 0) on top of sak
+  sa:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of sau
+  sa1:   limb(long: 0.38, thick: 0.07, curl: 0, color: cream) on top of sa
+  elr:   blob(long: 1.905, tall: 0.05, wide: 0.05, color: ink) on top of post
+  elk:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of elr
+  elu:   limb(long: 0.62, thick: 0.01, curl: 0) on top of elk
+  el:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of elu
+  el1:   limb(long: 0.66, thick: 0.07, curl: 0, color: cream) on top of el
+  oor:   blob(long: 1.015, tall: 0.05, wide: 0.05, color: ink) on top of post
+  ook:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of oor
+  oou:   limb(long: 0.62, thick: 0.01, curl: 0) on top of ook
+  oo:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of oou
+  oo1:   limb(long: 0.5, thick: 0.07, curl: 3, color: cream) on front of oo
+  oo2:   limb(long: 0.5, thick: 0.07, curl: 3, color: cream) on back of oo
+  oo3:   limb(long: 0.32, thick: 0.01, curl: 0) on top of oo
+  oo4:   blob(long: 0.05, tall: 0.05, wide: 0.05) on top of oo3
+  oo5:   limb(long: 0.3, thick: 0.06, curl: -0.1, color: cream) on front of oo4
+  oo6:   limb(long: 0.3, thick: 0.06, curl: -0.1, color: cream) on back of oo4
+  # 129 in the bold weight
+  n1r:   blob(long: 1.42, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  n1k:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of n1r
+  n1u:   limb(long: 0.19, thick: 0.01, curl: 0) on top of n1k
+  n1:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of n1u
+  n11:   limb(long: 0.3, thick: 0.06, curl: 0, color: cream) on top of n1
+  n2r:   blob(long: 1.22, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  n2k:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of n2r
+  n2u:   limb(long: 0.19, thick: 0.01, curl: 0) on top of n2k
+  n2:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of n2u
+  n21:   limb(long: 0.24, thick: 0.05, curl: -1.6, color: cream) on top of n2
+  n3r:   blob(long: 1.02, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  n3k:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of n3r
+  n3u:   limb(long: 0.16, thick: 0.01, curl: 0) on top of n3k
+  n3:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of n3u
+  n31:   blob(long: 0.22, tall: 0.06, wide: 0.06, color: cream) on top of n3
+  n4r:   blob(long: 0.84, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  n4k:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of n4r
+  n4u:   limb(long: 0.31, thick: 0.01, curl: 0) on top of n4k
+  n4:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of n4u
+  n41:   limb(long: 0.26, thick: 0.05, curl: 3, color: cream) on top of n4
+  n5r:   blob(long: 0.4, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  n5k:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of n5r
+  n5u:   limb(long: 0.32, thick: 0.01, curl: 0) on top of n5k
+  n5:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of n5u
+  n51:   limb(long: 0.19, thick: 0.05, curl: 3, color: cream) on front of n5
+  n52:   limb(long: 0.19, thick: 0.05, curl: 3, color: cream) on back of n5
+  n6r:   blob(long: 0.22, tall: 0.05, wide: 0.05, color: cream) on top of mid
+  n6k:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of n6r
+  n6u:   limb(long: 0.19, thick: 0.01, curl: 0) on top of n6k
+  n6:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of n6u
+  n61:   limb(long: 0.27, thick: 0.055, curl: 0, color: cream) on top of n6
+  # EUR in the light weight
+  er:    blob(long: 2.42, tall: 0.05, wide: 0.05, color: ink) on top of post
+  ek:    blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of er
+  eu:    limb(long: 0.24, thick: 0.01, curl: 0) on top of ek
+  e:     blob(long: 0.05, tall: 0.05, wide: 0.05) on top of eu
+  e1:    limb(long: 0.3, thick: 0.025, curl: 0, color: cream) on top of e
+  e2:    limb(long: 0.14, thick: 0.025, curl: -1, color: cream) on back of e
+  e3:    blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on top of e1
+  e4:    limb(long: 0.14, thick: 0.025, curl: -1, color: cream) on back of e3
+  e5:    limb(long: 0.13, thick: 0.01, curl: 0) on top of e
+  e6:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of e5
+  e7:    limb(long: 0.12, thick: 0.025, curl: -1, color: cream) on back of e6
+  ur:    blob(long: 1.82, tall: 0.05, wide: 0.05, color: ink) on top of post
+  uk:    blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of ur
+  uu:    limb(long: 0.24, thick: 0.01, curl: 0) on top of uk
+  u:     blob(long: 0.05, tall: 0.05, wide: 0.05) on top of uu
+  u1:    limb(long: 0.13, thick: 0.025, curl: 3, color: cream) on front of u
+  u2:    limb(long: 0.13, thick: 0.025, curl: 3, color: cream) on back of u
+  ulr:   blob(long: 1.98, tall: 0.05, wide: 0.05, color: ink) on top of post
+  ulk:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of ulr
+  ulu:   limb(long: 0.3, thick: 0.01, curl: 0) on top of ulk
+  ul:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of ulu
+  ul1:   limb(long: 0.24, thick: 0.025, curl: 0, color: cream) on top of ul
+  uzr:   blob(long: 1.66, tall: 0.05, wide: 0.05, color: ink) on top of post
+  uzk:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of uzr
+  uzu:   limb(long: 0.3, thick: 0.01, curl: 0) on top of uzk
+  uz:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of uzu
+  uz1:   limb(long: 0.24, thick: 0.025, curl: 0, color: cream) on top of uz
+  rr:    blob(long: 1.42, tall: 0.05, wide: 0.05, color: ink) on top of post
+  rk:    blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of rr
+  ru:    limb(long: 0.24, thick: 0.01, curl: 0) on top of rk
+  r:     blob(long: 0.05, tall: 0.05, wide: 0.05) on top of ru
+  r1:    limb(long: 0.3, thick: 0.025, curl: 0, color: cream) on top of r
+  r2:    blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on top of r1
+  r3:    limb(long: 0.26, thick: 0.025, curl: -3, color: cream) on back of r2
+  rlr:   blob(long: 1.14, tall: 0.05, wide: 0.05, color: ink) on top of post
+  rlk:   blob(long: 0.05, tall: 0.05, wide: 0.05, color: ink) on front of rlr
+  rlu:   limb(long: 0.24, thick: 0.01, curl: 0) on top of rlk
+  rl:    blob(long: 0.05, tall: 0.05, wide: 0.05) on top of rlu
+  rl1:   limb(long: 0.17, thick: 0.025, curl: 0.9, color: cream) on top of rl
+  eyes:  eyes(size: 0.02, apart: 0.1) on front of post
+}
+
+# Nobody sees these. The camera aims between them, and they give the lamps a direction to face.
+make seed {
+  size: 0.2
+  dot: blob(long: 0.05, tall: 0.05, wide: 0.05, color: moss)
+}
+
+make pole {
+  rod: blob(long: 0.05, tall: 2, wide: 0.05, color: ink)
+}
+
+place room {
+  sky:  dawn(sun: high, clouds: none)
+  far:  sea
+  land: hill(grass: short)
+  wind: calm
+  mid:  seed on crest
+  lit:  lamp_lit far left of mid
+  lit1: seed left of lit
+  lit2: seed left of lit1
+  lit3: seed left of lit2
+  lit4: seed left of lit3
+  lit5: seed left of lit4
+  lit6: seed left of lit5
+  gap1: seed far left of lit
+  off:  lamp far left of gap1
+  off1: seed left of off
+  off2: seed left of off1
+  off3: seed left of off2
+  off4: seed left of off3
+  off5: seed left of off4
+  off6: seed left of off5
+  gap2: seed far right of mid
+  spot: pole far right of gap2
+  rod1: pole right of spot
+  rod2: pole right of rod1
+  row1: seed in front of spot
+  row2: seed in front of row1
+  row3: seed in front of row2
+  row4: seed in front of row3
+  row5: seed in front of row4
+  row6: seed in front of row5
+  aim:  seed far left of row5
+  ink1: ink_wall behind row6
+  ink2: ink_floor behind row6
+  word: mark far right of spot
+}
+
+shot folded for 3s {
+  camera: medium on off and off6
+  off:    dozes
+  word:   glides to spot
+  at 0.3s title: "Light that        folds away." in sky, arrives word by word
+}
+shot count1 for 0.4s {
+  camera: medium on off and off6
+  off:    wakes, watches off6
+  lit:    watches lit6
+  word:   watches aim
+  title: "9 h" in sky, arrives word by word
+}
+shot count2 for 0.4s {
+  camera: medium on off and off6
+  title: "21 h" in sky, arrives word by word
+}
+shot count3 for 0.4s {
+  camera: medium on off and off6
+  title: "33 h" in sky, arrives word by word
+}
+shot lights_up for 2.8s {
+  camera: medium on lit and lit6
+  title: "38 h     410 g     2 joints       battery life   total weight no screws" in sky, arrives letter by letter
+}
+shot mark for 5s {
+  camera: medium on spot and rod2
+  title: "halo.example      Ships in March" in sky
+}

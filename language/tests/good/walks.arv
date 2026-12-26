@@ -1,0 +1,32 @@
+# Everybody can go to somebody, on eight arms or on one foot
+film "Walks"
+make snail {
+  body: slug
+  eyes: stalks on front of body
+}
+place hill {
+  oak: tree on crest
+  pip: octopus under oak
+  dot: snail far left of pip
+  tim: octopus(size: big, skin: teal) far right of pip
+  hat: bowler on pip
+}
+shot a for 6s {
+  pip: glides to dot, watches dot
+  at 1s dot: glides to pip
+  at 1s tim: glides to oak
+  at 3s pip: gives hat to dot
+}
+shot b for 6s {
+  at 0.2s hat: lifts off, tumbles downwind
+  at 1s pip: chases hat
+  at 2s pip: leaps, catches hat
+  at 3s pip: glides to tim
+  at 5s tim: glides to hat
+}
+#= shots.0.events.0 {"t": 0, "who": "pip", "do": "glide", "target": "dot"}
+#= shots.0.events.1.do "watch"
+#= shots.0.events.2 {"t": 1, "who": "dot", "do": "glide", "target": "pip"}
+#= shots.0.events.3 {"t": 1, "who": "tim", "do": "glide", "target": "oak"}
+#= shots.1.events.5 {"t": 3, "who": "pip", "do": "glide", "target": "tim"}
+#= shots.1.events.6.target "hat"

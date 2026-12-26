@@ -1,0 +1,13 @@
+# Stands on two thin legs and thinks it over
+make heron(coat: sky, beak: mustard) {
+  moves: glides
+  size:  1.5
+  body:  blob(long: 0.5, tall: 0.3, wide: 0.26, color: coat)
+  tail:  limb(long: 0.26, thick: 0.1, curl: -0.3, color: coat) on back of body
+  neck:  limb(long: 0.72, thick: 0.09, curl: 0.5, color: snow) on top of body
+  head:  blob(long: 0.27, tall: 0.18, wide: 0.17, color: snow) on top of neck
+  beak:  limb(long: 0.34, thick: 0.035, curl: 0, color: beak) on front of head
+  plume: limb(long: 0.26, thick: 0.03, curl: 1.2, color: ink) on back of head
+  eyes:  eyes(kind: wedge) on front of head
+  legs:  limb(long: 0.78, thick: 0.026, curl: 0.1, count: 2, color: beak) under body
+}

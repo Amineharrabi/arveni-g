@@ -1,0 +1,12 @@
+[package]
+name = "g-page"
+description = "Letters as shapes, and flat pages: a grid, exact type and what is shown when"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+fontdb = "0.23"
+ttf-parser = "0.25"

@@ -1,0 +1,29 @@
+film "o" {
+  size: 1080x1920
+  seed: 3
+}
+place n {
+  sky: night(moon: crescent, stars: many, clouds: none)
+  far: headlands(3)
+  land: hill(grass: long, flowers: none)
+  oak: tree(kind: oak, age: 20) on crest
+  worm: worm beside oak
+  dot: octopus(size: big, skin: ink) far left of worm
+}
+make worm {
+  size: 2
+  body: slug(long: 2, thick: 0.3, color: snow)
+  horn: spiral(size: 0.3, turns: 4, color: ink) on top of body
+  eyes: eyes(size: 0.2) on front of body
+}
+shot a for 3s {
+  camera: wide on worm
+  at 0.1s title: "o" in sky
+}
+shot b for 3s {
+  camera: medium on dot
+  at 0.5s dot: watches viewer
+}
+shot c for 3s {
+  camera: close on worm
+}

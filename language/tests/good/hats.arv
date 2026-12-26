@@ -1,0 +1,34 @@
+# Two hats that change hands, across shots
+film "Hats"
+place hill {
+  pip: octopus
+  dot: octopus(size: big) left of pip
+  hat: bowler on pip
+  cap: bowler(felt: red, band: snow) in front of dot
+}
+shot a for 6s {
+  cap: tumbles downwind
+  dot: chases cap
+  at 1s dot: catches cap
+  at 2s dot: gives cap to pip
+  at 1.5s hat: lifts
+  at 3s cap: lifts, tumbles
+  at 4s pip: catches cap, wears cap
+}
+shot b for 4s {
+  dot: catches hat
+  at 1s dot: wears hat
+  at 2s cap: lifts off
+  at 2s dot: gives hat to pip
+  at 3s dot: catches cap
+  at 3.5s cap: lifts off
+}
+shot c for 2s { cap: tumbles }
+#= place.things.2.make "bowler"
+#= place.things.3.make "bowler(felt: red, band: snow)"
+#= place.things.3.at ["infrontof", "dot"]
+#= shots.0.events.3.do "lift"
+#= shots.0.events.4 {"t": 2, "who": "dot", "do": "give", "target": "cap", "to": "pip"}
+#= shots.0.events.7.do "catch"
+#= shots.0.events.8.do "wear"
+#= shots.2.events.0 {"t": 0, "who": "cap", "do": "tumble"}

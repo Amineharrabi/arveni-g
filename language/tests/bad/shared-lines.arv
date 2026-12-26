@@ -1,0 +1,25 @@
+# Everything has its own line. A comma only goes between the parts of one instruction.
+film "Shared lines" { size: 1080x1080, seed: 3 }
+make snail {
+  body: slug, eyes: eyes on front of body
+}
+place hill {
+  sky: dusk, clouds: many
+  oak: tree(age: 60), kind: pine
+  pip: octopus under oak, size: big
+  dot: snail beside pip, hat: bowler on pip, felt: plum
+}
+shot a for 4s {
+  camera: close on pip, title: "Hello"
+  at 1s pip: smiles, dot: wakes
+  at 2s pip: waves at dot dot: watches pip
+}
+#! 2: `size: 1080x1080` and below it `seed: 3`
+#! 4: `body: slug` and below it `eyes: eyes on front of body`
+#! 7: sky: dusk(clouds: many)
+#! 8: oak: tree(age: 60, kind: pine)
+#! 9: pip: octopus(size: big) under oak
+#! 10: `dot: snail beside pip` and below it `hat: bowler(felt: plum) on pip`
+#! 13: `camera: close on pip` and below it `title: "Hello"`
+#! 14: `at 1s pip: smiles` and below it `at 1s dot: wakes`
+#! 15: `at 2s pip: waves at dot` and below it `at 2s dot: watches pip`

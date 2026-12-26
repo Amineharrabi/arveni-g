@@ -1,0 +1,18 @@
+[package]
+name = "g-draw"
+description = "What looks that draw by hand share: facts about every pixel, contour lines, strokes, strips of ground"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+g-render.workspace = true
+bytemuck.workspace = true
+rayon.workspace = true
+wgpu = { version = "31", default-features = false }
+
+[dev-dependencies]
+g-world.workspace = true
+png = "0.18"

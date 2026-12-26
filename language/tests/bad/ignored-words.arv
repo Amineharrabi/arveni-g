@@ -1,0 +1,12 @@
+film "Decoration"
+place hill {
+  wind: breeze(0.3) toward sun
+  pip: octopus
+}
+shot a for 2s {
+  camera: close on pip, eye level
+  pip: dozes softly
+}
+#! 3: toward
+#! 7: eye
+#! 8: softly

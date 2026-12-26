@@ -1,0 +1,16 @@
+film "Parts"
+make thing {
+  eyes: eyes
+  body: blob
+  arm: limb on elbow
+  leg: limb(count: 40) under body
+  hat: blob
+  moves: flies
+}
+place hill { t: thing }
+shot a for 1s { }
+#! 3: body
+#! 5: elbow
+#! 6: 12
+#! 7: on
+#! 8: glides

@@ -1,0 +1,20 @@
+<!doctype html>
+<script type="module">
+// Poses of the prototype's "The Hat", saved so G can prove it plays the same film. Run tests/prototype.py.
+import { readFilm } from '/engine/lang.js';
+import { buildWorld } from '/engine/world/index.js';
+const post = (path, body) => fetch(path, { method: 'POST', body });
+try {
+  const film = readFilm(await (await fetch('/films/the-hat.arv')).text()), w = buildWorld(film);
+  const rows = [];
+  for (let i = 0; i < 180; i++) {
+    const t = i / 10, s = w.at(t);
+    rows.push({ t, eye: s.cam.eye, target: s.cam.target, fov: s.cam.fov, root: s.pip.root, middle: s.pip.middle, fwd: s.pip.F, hat: s.hat.p, hatUp: s.hat.U, mode: s.hat.mode,
+      eyeL: s.pip.eyes[0].c, gaze: s.pip.eyes[0].gaze, tips: s.pip.tips, wind: w.wind.strength(t) });
+  }
+  const line = w.timeline();
+  await post('/score', JSON.stringify({ rows, tree: { base: w.oak.base, height: w.oak.H, spread: w.oak.spread, trunk: w.oak.trunkR }, steps: line.shots.flatMap((s) => s.steps.map((x) => s.start + x)),
+    ground: [[0, 0], [0.7, 1.4], [-6, 2], [-13, 0.5], [2.6, -1.5]].map(([x, z]) => [x, z, w.land.height(x, z)]), windDir: w.wind.dir }));
+  await post('/done', '');
+} catch (e) { await post('/fail', `${e.stack ?? e}`); }
+</script>

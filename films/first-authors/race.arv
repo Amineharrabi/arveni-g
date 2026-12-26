@@ -1,0 +1,56 @@
+film "Windy Day Chase" { seed: 11 }
+
+make lumpkin {
+  moves: glides
+  size:  0.8
+  body:  slug(long: 0.9, thick: 0.25, lift: 0.4, color: sand)
+  shell: spiral(size: 0.5, turns: 2.5, color: plum) on top of body
+  eyes:  stalks on front of body
+  mouth: mouth on front of body
+}
+
+place windhill {
+  sky:   day(sun: high, clouds: many)
+  far:   sea, headlands(2)
+  land:  hill(grass: long, flowers: some)
+  wind:  breeze(0.1)
+  birch: tree(kind: birch, age: 30) far right of pip
+  pip:   octopus(size: small, skin: coral) on crest
+  hat:   bowler(felt: wine) on pip
+  dot:   lumpkin far left of pip
+}
+
+shot calm for 4s {
+  camera: wide on pip and dot, drifts toward hat
+  at 0.5s title: "Windy Day" in sky, arrives word by word
+  at 1.5s pip: watches sky
+  at 2.5s dot: watches hat
+}
+
+shot gust for 4s {
+  camera: side on pip
+  at 0.5s wind: gust(0.9) for 3s
+  at 1.0s hat: lifts off, tumbles downwind
+  at 1.5s pip: startled, watches hat
+  at 2.2s pip: chases hat
+}
+
+shot chase for 5s {
+  camera: side on pip
+  at 0.3s pip: chases hat
+  at 2.0s pip: leaps, catches hat
+}
+
+shot slow for 7s {
+  camera: wide on dot and pip, drifts toward hat
+  at 0.5s dot: glides to pip
+  at 3.0s pip: gives hat to dot
+}
+
+shot winner for 4s {
+  camera: close on dot and pip
+  at 0.5s pip: watches dot
+  at 1.5s dot: smiles
+  at 2.5s pip: startled
+  at 2.8s dot: watches viewer
+}

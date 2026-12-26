@@ -1,0 +1,11 @@
+# Does what it wants
+make cat(fur: ink) {
+  size:  0.8
+  body:  blob(long: 0.72, tall: 0.36, wide: 0.3, color: fur)
+  head:  blob(long: 0.34, tall: 0.32, wide: 0.38, color: fur) on front of body
+  ears:  limb(long: 0.16, thick: 0.06, curl: 0, count: 2, color: fur) on top of head
+  tail:  limb(long: 0.75, thick: 0.06, curl: 1.8, color: fur) on back of body
+  legs:  limb(long: 0.34, thick: 0.07, curl: 0.1, count: 4, color: fur) under body
+  eyes:  eyes(kind: slit) on front of head
+  mouth: mouth(kind: small) on front of head
+}

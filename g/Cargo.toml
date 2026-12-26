@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1"
+bytemuck = { version = "1", features = ["derive"] }
+arveni = { path = "crates/arveni" }
+g-core = { path = "crates/g-core" }
+g-place = { path = "crates/g-place" }
+g-page = { path = "crates/g-page" }
+g-world = { path = "crates/g-world" }
+g-render = { path = "crates/g-render" }
+g-sound = { path = "crates/g-sound" }
+g-draw = { path = "crates/g-draw" }
+g-look-gouache = { path = "crates/g-look-gouache" }
+g-look-vector = { path = "crates/g-look-vector" }
+g-look-paper = { path = "crates/g-look-paper" }
+g-look-shadow = { path = "crates/g-look-shadow" }
+g-look-ink = { path = "crates/g-look-ink" }
+g-look-chalk = { path = "crates/g-look-chalk" }
+g-look-woodcut = { path = "crates/g-look-woodcut" }
+g-look-stitch = { path = "crates/g-look-stitch" }
+
+# The world is a lot of math: keep it fast while developing too
+[profile.dev]
+opt-level = 1
+[profile.dev.package."*"]
+opt-level = 3
+[profile.release]
+lto = "thin"

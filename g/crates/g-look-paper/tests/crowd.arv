@@ -1,0 +1,41 @@
+film "A very long title, to see if it still fits" { seed: 12 }
+place crowd {
+  sky: day(sun: high, clouds: many)
+  far: sea, headlands(3)
+  land: hill(grass: short, flowers: many)
+  oak: tree(kind: oak, age: 90) on crest
+  pine: tree(kind: pine) far left of oak
+  birch: tree(kind: birch) far right of oak
+  pip: octopus(size: small) under oak
+  dot: octopus(size: big, skin: teal) beside pip
+  tom: octopus(size: small, skin: plum) left of dot
+  blip: thing beside tom
+  red: bowler(felt: red) on pip
+  blue: bowler(felt: sky, band: ink) on dot
+  hat: bowler on blip
+}
+make thing {
+  moves: hops
+  body: spiral(size: 0.6, turns: 3, color: rose)
+  head: blob(long: 0.5, tall: 0.5, color: mint) on front of body
+  eyes: stalks(long: 0.5) on top of head
+  mouth: mouth(wide: 0.2) on front of head
+  arm: limb(long: 0.6) on body
+  tail: limb(long: 1.2) on back of body
+}
+shot all for 4s {
+  camera: wide on pip, drifts toward oak
+  at 0.2s title: "A very long title, to see if it still fits the sky" in sky, arrives word by word
+  at 1s wind: gust(1) for 2s
+  at 1s red: lifts off, tumbles downwind
+  at 1.5s pip: chases red
+}
+shot face for 3s {
+  camera: close on blip and tom
+  at 1s blip: smiles
+  at 1s tom: waves at blip
+}
+shot run for 3s {
+  camera: side on dot
+  at 0.5s dot: leaps
+}

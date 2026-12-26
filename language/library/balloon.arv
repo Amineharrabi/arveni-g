@@ -1,0 +1,8 @@
+# Wants to leave. Hold on to it
+make balloon(skin: coral) {
+  moves:  tumbles
+  size:   0.8
+  skin:   spun(outline: "0 0.62, 0.16 0.58, 0.25 0.44, 0.24 0.3, 0.14 0.12, 0.03 0", color: skin)
+  knot:   spun(outline: "0.015 0.04, 0.045 0", color: skin) under skin
+  string: limb(long: 0.6, thick: 0.01, curl: 0.6, color: ink) under knot
+}

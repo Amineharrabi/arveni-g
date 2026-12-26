@@ -1,0 +1,50 @@
+film "First Light" { seed: 11 }
+
+make tuft {
+  moves: glides
+  size:  0.6
+  body:  blob(long: 0.6, tall: 0.5, wide: 0.5, color: mint)
+  fluff: limb(long: 0.3, thick: 0.05, count: 2, curl: 0.5, color: mustard) on top of body
+  eyes:  stalks(long: 0.25, eye: 0.1) on front of body
+  mouth: mouth(wide: 0.15) on front of body
+}
+
+place dawn_hill {
+  sky:   dawn(sun: low, clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(grass: short, flowers: some)
+  wind:  breeze(0.1)
+  birch: tree(kind: birch, age: 30) on crest
+  pip:   octopus(skin: coral) under birch
+  dot:   tuft far left of pip
+}
+
+shot wake for 5s {
+  camera: wide on birch, drifts toward dot
+  title: "First light" in sky, arrives word by word
+  pip:    dozes
+  dot:    dozes
+  at 1.5s dot: wakes
+  at 2.5s dot: watches sky
+}
+
+shot discover for 6s {
+  camera: side on dot
+  at 0.5s dot: watches sky
+  at 2s dot: glides to pip
+}
+
+shot show for 6s {
+  camera: close on dot and pip
+  at 0.5s pip: wakes
+  at 1s dot: watches pip
+  at 2s pip: watches sky
+  at 3s dot: smiles
+  at 4s pip: smiles
+}
+
+shot kept for 5s {
+  camera: wide on birch, drifts toward pip
+  at 0.5s dot: smiles
+  at 1s pip: waves at dot
+}

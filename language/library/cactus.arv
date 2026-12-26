@@ -1,0 +1,10 @@
+# Has stood there for a hundred years with its arms up
+make cactus(skin: moss, bloom: rose) {
+  size:  1.4
+  body:  spun(outline: "0 1.4, 0.13 1.36, 0.2 1.22, 0.21 0.6, 0.18 0", color: skin)
+  left:  bar(long: 0.26, thick: 0.2, facing: left, color: skin) on left of body
+  up:    bar(long: 0.46, thick: 0.2, color: skin) on top of left of left
+  right: bar(long: 0.2, thick: 0.17, facing: right, color: skin) on right of body, 0.22 above body
+  two:   bar(long: 0.32, thick: 0.17, color: skin) on top of right of right
+  bloom: ball(size: 0.13, color: bloom) on top of body
+}

@@ -1,0 +1,81 @@
+# Everybody seems to have forgotten Nib's birthday.
+film "Nib's Birthday" { seed: 24 }
+
+make puff {
+  moves: hops
+  size:  0.7
+  body:  blob(long: 0.6, tall: 0.65, wide: 0.6, color: mustard)
+  tuft:  limb(long: 0.3, thick: 0.05, curl: 1.5, count: 3, color: coral) on top of body
+  eyes:  eyes(size: 0.15, apart: 0.8) on front of body
+  mouth: mouth(wide: 0.18) on front of body
+  feet:  limb(long: 0.16, thick: 0.08, count: 2, color: ink) under body
+}
+
+make snail {
+  size:  0.9
+  body:  slug(long: 1.2, lift: 0.5, color: sand)
+  shell: spiral(size: 0.6, turns: 3, color: moss) on top of body
+  eyes:  stalks(long: 0.35) on front of body
+  mouth: mouth on front of body
+}
+
+place birthday_hill {
+  sky:  dusk(clouds: few)
+  far:  sea, headlands(2)
+  land: hill(flowers: many)
+  wind: breeze(0.2)
+  oak:  tree(kind: oak, age: 70) on crest
+  nib:  puff under oak
+  pip:  octopus(size: big, skin: teal) far left of nib
+  hat:  bowler(felt: plum, band: mustard) on pip
+  moss: snail right of nib
+}
+
+shot morning for 4s {
+  camera: wide on nib
+  moss:   dozes
+  pip:    watches sky
+  at 0.5s title: "Nib's Birthday" in sky, arrives word by word
+  at 1.5s nib: watches moss
+  at 3s   nib: watches pip
+}
+
+shot hint for 5.5s {
+  camera: wide on nib and pip
+  at 0.3s nib: glides to pip
+  pip:    watches sky
+}
+
+shot nobody for 4s {
+  camera: close on nib and pip
+  nib:    watches pip
+  pip:    watches sky
+  at 2s   nib: watches viewer
+  at 3s   nib: dozes
+}
+
+shot gust for 6s {
+  camera: side on pip
+  at 0.5s wind: gust(0.8) for 2s
+  at 1s   hat:  lifts off, tumbles downwind
+  at 1.4s pip:  startled, watches hat
+  at 2.2s pip:  chases hat
+  at 4s   pip:  leaps, catches hat
+}
+
+shot present for 7s {
+  camera: medium on nib and pip
+  at 0.3s nib: wakes, watches hat
+  at 1s   nib: glides to pip
+  at 3.5s pip: gives hat to nib
+  at 6s   nib: smiles
+  at 6.2s pip: smiles
+}
+
+shot remembered for 3.5s {
+  camera: wide on nib and pip
+  at 0.3s pip: waves at nib
+  at 0.8s moss: wakes, watches nib
+  at 1.6s moss: smiles
+  at 2.2s nib: watches viewer
+}

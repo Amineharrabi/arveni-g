@@ -1,0 +1,74 @@
+# Bodies of every kind, to see that they look like somebody
+film "Zoo" { seed: 5 }
+make hare {
+  moves: hops
+  size: 0.8
+  body: blob(long: 0.7, tall: 0.75, wide: 0.6, color: rose)
+  ears: limb(long: 0.55, thick: 0.09, curl: 0.4, count: 2) on top of body
+  eyes: eyes(size: 0.13, apart: 0.8) on front of body
+  mouth: mouth(wide: 0.18) on front of body
+  tail: blob(long: 0.18, tall: 0.18, wide: 0.18, color: snow) on back of body
+  legs: limb(long: 0.25, thick: 0.1, curl: 0.3, count: 4) under body
+}
+make worm {
+  moves: glides
+  body: slug(long: 1.6, thick: 0.17, lift: 0.7, color: mint)
+  eyes: eyes(size: 0.1, apart: 0.7) on front of body
+  mouth: mouth(wide: 0.14) on front of body
+  horn: spiral(size: 0.25, turns: 1.5, color: mustard) on top of body
+}
+make nautilus {
+  moves: glides
+  size: 0.9
+  body: spiral(size: 0.9, turns: 3, color: cream)
+  eyes: stalks(long: 0.2, eye: 0.09) on front of body
+  arms: limb(long: 0.4, thick: 0.05, curl: 1.2, count: 6, color: coral) on front of body
+}
+make sprout {
+  moves: hops
+  body: limb(long: 0.9, thick: 0.16, curl: 0.5, color: moss)
+  eyes: eyes(size: 0.1, apart: 0.7) on front of body
+  mouth: mouth(wide: 0.15) on front of body
+  leaves: limb(long: 0.35, thick: 0.06, curl: 1, count: 3, color: mint) on top of body
+}
+place garden {
+  sky: day
+  far: sea, headlands(3)
+  land: hill(grass: short, flowers: some)
+  wind: breeze(0.3)
+  oak: tree on crest
+  bun: hare under oak
+  wim: worm left of bun
+  nau: nautilus right of bun
+  spr: sprout far left of bun
+}
+shot all for 4s {
+  camera: wide on oak, drifts toward bun
+  bun: smiles
+  wim: watches bun
+}
+shot faces for 4s {
+  camera: medium on bun and wim
+  bun: watches wim
+  wim: watches viewer
+  at 1s bun: smiles
+  at 2s wim: smiles
+}
+shot shell for 4s {
+  camera: close on nau
+  nau: watches viewer
+  at 1.5s nau: watches sky
+  at 2.5s nau: dozes
+}
+shot stem for 4s {
+  camera: medium on spr
+  spr: dozes
+  at 1s spr: wakes
+  at 1.6s spr: glides to bun
+}
+shot meet for 5s {
+  camera: side on spr
+  spr: watches viewer
+  at 1s spr: smiles
+  at 1.4s bun: glides to nau
+}

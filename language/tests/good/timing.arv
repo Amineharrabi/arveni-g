@@ -1,0 +1,33 @@
+film "Timing"
+place hill {
+  pip: octopus
+  hat: bowler on pip
+}
+shot a for 4s {
+  at 3s   wind:  gust
+  at 2s   title: "Two words" in sky, arrives word by word
+  at 0.5s title: "One"
+  wind: gust(0.4) for 1s
+  at 1s   wind:  breeze(0.6)
+  at 1s   hat:   lifts, tumbles
+}
+shot b for 3s {
+  camera: side on pip
+  pip: chases hat
+  at 1s pip: leaps, catches hat
+  at 2s pip: wears hat
+}
+#= shots.0.events.0.do "gust"
+#= shots.0.events.0.power 0.4
+#= shots.0.events.0.dur 1
+#= shots.0.events.1.text "One"
+#= shots.0.events.1.by_word false
+#= shots.0.events.2.do "breeze"
+#= shots.0.events.2.power 0.6
+#= shots.0.events.3.do "lift"
+#= shots.0.events.4.do "tumble"
+#= shots.0.events.5.by_word true
+#= shots.0.events.6.power 0.7
+#= shots.0.events.6.dur 1
+#= shots.1.events.3.t 2
+#= shots.1.events.3.target "hat"

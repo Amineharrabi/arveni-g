@@ -1,0 +1,16 @@
+[package]
+name = "g-place"
+description = "Grows the place: sky, land, wind and trees"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+# The tests draw rough pictures of trees and skies, to look at
+png = "0.18"

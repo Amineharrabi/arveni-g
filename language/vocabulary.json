@@ -1,0 +1,246 @@
+{
+  "version": "0.4",
+  "about": "Every word .arv knows. The reader, the guide and every engine are driven by this one file.",
+  "film": {
+    "size": { "type": "size", "default": [1920, 1080], "doc": "Picture size in pixels" },
+    "fps": { "type": "number", "min": 12, "max": 60, "default": 24, "doc": "Frames per second" },
+    "seed": { "type": "number", "min": 0, "max": 999999, "default": 1, "doc": "Same seed, same world. Change it to grow a different tree" }
+  },
+  "sky": {
+    "dawn": { "doc": "Pale pink and gold, sun just up", "args": { "sun": { "options": ["low", "high", "behind"], "default": "low" }, "clouds": { "options": ["none", "few", "many"], "default": "few" } } },
+    "day": { "doc": "Clear blue, high sun", "args": { "sun": { "options": ["low", "high", "behind"], "default": "high" }, "clouds": { "options": ["none", "few", "many"], "default": "few" } } },
+    "dusk": { "doc": "Orange to violet, low sun, long shadows", "args": { "sun": { "options": ["low", "high", "behind"], "default": "low" }, "clouds": { "options": ["none", "few", "many"], "default": "few" } } },
+    "night": { "doc": "Deep blue, moonlight", "args": { "moon": { "options": ["crescent", "full", "behind"], "default": "full" }, "stars": { "options": ["none", "few", "many"], "default": "many" }, "clouds": { "options": ["none", "few", "many"], "default": "few" } } }
+  },
+  "far": {
+    "sea": { "doc": "Open water to the horizon", "args": {} },
+    "headlands": { "doc": "Layers of distant land", "count": { "min": 0, "max": 3, "default": 2 }, "args": {} }
+  },
+  "land": {
+    "hill": { "doc": "One broad hill with a crest", "args": { "of": { "options": ["sand", "snow", "grass"], "default": "grass" }, "grass": { "options": ["short", "long"], "default": "long" }, "flowers": { "options": ["none", "some", "many"], "default": "none" } } },
+    "flat": { "doc": "Level ground, and the horizon a straight line. crest is its middle", "args": { "of": { "options": ["sand", "snow", "grass"], "default": "grass" }, "grass": { "options": ["short", "long"], "default": "short" }, "flowers": { "options": ["none", "some", "many"], "default": "none" } } },
+    "dunes": { "doc": "Long waves of sand or snow with sharp edges, one side in the light and one in the dark", "args": { "of": { "options": ["sand", "snow"], "default": "sand" } } },
+    "nothing": { "doc": "No ground, no sky, no horizon: one color, and a small shadow under whoever stands there", "args": { "color": { "type": "color", "default": "#f3ead8" } } }
+  },
+  "page": {
+    "page": {
+      "doc": "A flat page instead of a landscape: no hill, no sky, no camera. Lengths on it are pixels of the film",
+      "args": {
+        "color": { "type": "color", "default": "snow", "doc": "of the page" },
+        "margin": { "type": "number", "min": 0, "max": 2000, "default": 120, "doc": "free on all four sides" },
+        "columns": { "type": "number", "min": 1, "max": 24, "default": 12, "doc": "equally wide, from margin to margin" },
+        "gap": { "type": "number", "min": 0, "max": 500, "default": 40, "doc": "between two columns" }
+      }
+    }
+  },
+  "flat": {
+    "text": {
+      "doc": "Words on the page. \" / \" starts a new line, *stars* make a word heavier: text(\"*129* EUR\", weight: light)",
+      "args": {
+        "size": { "type": "number", "min": 6, "max": 2000, "default": 48, "doc": "of the font, in pixels" },
+        "weight": { "options": ["light", "regular", "medium", "bold", "black"], "default": "regular" },
+        "color": { "type": "color", "default": null, "doc": "dark on a light page and light on a dark one, if it isn't set" },
+        "line": { "type": "number", "min": 0.5, "max": 4, "default": 1.2, "doc": "from one line to the next, in sizes" },
+        "spacing": { "type": "number", "min": -20, "max": 200, "default": 0, "doc": "added between letters, in percent of the size" },
+        "font": { "options": ["sans", "serif", "mono"], "default": "sans" },
+        "align": { "options": ["left", "middle", "right"], "default": null, "doc": "if its place shouldn't decide" }
+      }
+    },
+    "rule": {
+      "doc": "A thin line, as wide as the columns it is in, or from margin to margin",
+      "args": { "thick": { "type": "number", "min": 1, "max": 200, "default": 2 }, "color": { "type": "color", "default": null } }
+    },
+    "panel": {
+      "doc": "A flat area behind other things. Without a width it is as wide as the columns it is in",
+      "args": { "wide": { "type": "number", "min": 0, "max": 8192, "default": 0 }, "tall": { "type": "number", "min": 1, "max": 8192, "default": 200 }, "round": { "type": "number", "min": 0, "max": 4096, "default": 0, "doc": "of the corners" }, "color": { "type": "color", "default": null } }
+    }
+  },
+  "spread": {
+    "doc": "Where something is on a page. One phrase says where from left to right, one where from top to bottom",
+    "across": {
+      "at left margin": "left", "at right margin": "right", "in left half": "lefthalf", "in right half": "righthalf",
+      "in column": "column", "in columns": "columns", "right of": "rightof", "left of": "leftof"
+    },
+    "down": {
+      "at top margin": "top", "at bottom margin": "bottom", "in top half": "tophalf", "in bottom half": "bottomhalf",
+      "on baseline of": "baseline", "under": "under", "above": "above"
+    },
+    "middle": "in middle",
+    "verbs": ["appears", "leaves", "counts", "turns"],
+    "bodies": ["opens", "closes", "turns", "stops", "lights", "dims", "faces"]
+  },
+  "air": {
+    "clear": { "doc": "One can see all the way", "args": {} },
+    "fog": { "doc": "What is far away fades, 0 to 1. Whoever the camera looks at stays clear", "count": { "min": 0, "max": 1, "default": 0.5 }, "args": {} }
+  },
+  "wind": {
+    "calm": { "doc": "Almost still air, the same as breeze(0.05)", "args": {} },
+    "breeze": { "doc": "Steady wind, 0 to 1", "count": { "min": 0, "max": 1, "default": 0.3 }, "args": {} },
+    "gust": { "doc": "A burst of wind, 0 to 1. Add a length: gust(0.8) for 2s", "count": { "min": 0, "max": 1, "default": 0.7 }, "args": {}, "only": "shot" }
+  },
+  "kinds": {
+    "tree": {
+      "doc": "Grows branch by branch, so no two seeds match",
+      "args": { "kind": { "options": ["oak", "pine", "birch"], "default": "oak" }, "age": { "type": "number", "min": 10, "max": 200, "default": 60 } },
+      "verbs": []
+    }
+  },
+  "make": {
+    "doc": "Invent a creature or build a thing from parts",
+    "moves": { "options": ["glides", "hops", "tumbles"], "default": "glides", "doc": "tumbles is for a light thing the wind can take, such as a hat or a letter" },
+    "size": { "type": "number", "min": 0.2, "max": 3, "default": 1 },
+    "sides": { "on": "middle", "on top of": "top", "on front of": "front", "on back of": "back", "under": "under" },
+    "face": ["eyes", "stalks", "mouth"],
+    "color": { "type": "color", "default": "coral" },
+    "of": {
+      "plain": { "doc": "Smooth and matt, like painted wood or good plastic", "color": "#e9e2d3" },
+      "wood": { "doc": "Warm, with a grain", "color": "#b07a45" },
+      "metal": { "doc": "Hard, with bright edges", "color": "#8b939c" },
+      "cloth": { "doc": "Thin and soft, moves a little in the wind", "color": "#f0e3c6" },
+      "glass": { "doc": "Clear and shiny", "color": "#b9dbe6" },
+      "stone": { "doc": "Heavy and rough", "color": "#9b968c" },
+      "felt": { "doc": "Thick and soft, as hats are made of", "color": "#2c3660" },
+      "skin": { "doc": "Alive", "color": "#ee6a4d" },
+      "light": { "doc": "Shines when something lights it, pale before", "color": "#ffc861" }
+    },
+    "facing": { "options": ["up", "down", "front", "back", "left", "right"], "default": "up", "doc": "Where a bar points, or the flat side of a disc or ring looks. A wheel faces left" },
+    "lean": { "type": "number", "min": -90, "max": 90, "default": 0, "doc": "Degrees it is tipped to the front, or to the back below 0" },
+    "touch": { "on top of": "top", "under": "bottom", "on front of": "front", "on back of": "back", "on left of": "left", "on right of": "right", "on both sides of": "both", "on": "top" },
+    "apart": { "above": "top", "below": "bottom", "in front of": "front", "behind": "back", "left of": "left", "right of": "right" },
+    "ends": { "top": "top", "bottom": "bottom", "front": "front", "back": "back", "left": "left", "right": "right", "middle": "middle" }
+  },
+  "shapes": {
+    "bar": { "doc": "A round rod. tip is how thick the far end is, 0 a point, 1 the same. bend bows it", "args": { "long": { "type": "number", "min": 0.005, "max": 30, "default": 1 }, "thick": { "type": "number", "min": 0.002, "max": 10, "default": 0.04 }, "tip": { "type": "number", "min": 0, "max": 5, "default": 1 }, "bend": { "type": "number", "min": -1, "max": 1, "default": 0 } } },
+    "ring": { "doc": "A hoop, a tyre, a rim. size is from edge to edge", "args": { "size": { "type": "number", "min": 0.01, "max": 30, "default": 0.5 }, "thick": { "type": "number", "min": 0.002, "max": 5, "default": 0.03 } } },
+    "disc": { "doc": "A round plate, a gear, a coin, a drum", "args": { "size": { "type": "number", "min": 0.01, "max": 30, "default": 0.4 }, "thick": { "type": "number", "min": 0.002, "max": 10, "default": 0.04 } } },
+    "ball": { "doc": "A ball", "args": { "size": { "type": "number", "min": 0.005, "max": 30, "default": 0.3 } } },
+    "box": { "doc": "A block or a board. long is from front to back, wide from left to right", "args": { "long": { "type": "number", "min": 0.002, "max": 30, "default": 0.4 }, "tall": { "type": "number", "min": 0.002, "max": 30, "default": 0.3 }, "wide": { "type": "number", "min": 0.002, "max": 30, "default": 0.4 }, "round": { "type": "number", "min": 0, "max": 1, "default": 0.1 } } },
+    "sheet": { "doc": "Something thin. Say across what it is spread, or give it a size", "args": { "long": { "type": "number", "min": 0.01, "max": 30, "default": 0.5 }, "wide": { "type": "number", "min": 0.01, "max": 30, "default": 0.5 } } },
+    "band": { "doc": "A belt, chain or string around two things", "args": { "thick": { "type": "number", "min": 0.002, "max": 1, "default": 0.015 }, "wide": { "type": "number", "min": 0.002, "max": 2, "default": 0.03 } } }
+  },
+  "joints": {
+    "turns": { "doc": "Spins around its own middle: crank: turns on frame" },
+    "hinges": { "doc": "Tips up where it is attached: arm: hinges on base from 0 to 90. With an edge, a lid or a door: lid: hinges on back of box", "range": [0, 90] },
+    "fans": { "doc": "Copies spread like a hand of cards, the first stays: ribs: fans on hub from 0 to 120", "range": [0, 90] },
+    "swivels": { "doc": "Turns left and right, like a handlebar or a head: from -45 to 45", "range": [-45, 45] },
+    "slides": { "doc": "Moves in a line: drawer: slides front on desk from 0 to 0.3, or ring: slides along rail", "range": [0, 0.3] },
+    "drives": { "doc": "Passes its movement on, by gear, belt or string: crank: drives wheel 2.5 times. A minus turns it the other way. A hinge driven by something that turns goes up and down once a turn" }
+  },
+  "made": { "doc": "Anything built in a make block", "needs": { "watches": ["eyes", "stalks"], "wakes": ["eyes", "stalks"], "dozes": ["eyes", "stalks"], "startled": ["eyes", "stalks"], "smiles": ["mouth", "eyes", "stalks"], "waves": ["arms"], "chases": ["arms"], "leaps": ["arms"], "catches": ["arms"], "gives": ["arms"] }, "verbs": ["dozes", "wakes", "startled", "smiles", "watches", "waves", "glides", "chases", "leaps", "catches", "wears", "gives"] },
+  "loose": { "doc": "Anything light, from a make block with moves: tumbles", "verbs": ["lifts", "tumbles"] },
+  "built": { "doc": "Anything with a hard part or a joint", "verbs": ["rolls", "flies", "lands", "stops", "faces", "turns", "opens", "closes", "lights", "dims", "watches", "wakes", "dozes", "startled", "smiles"] },
+  "parts": {
+    "slug": { "doc": "A long soft body with a raised front", "args": { "long": { "type": "number", "min": 0.2, "max": 4, "default": 1 }, "thick": { "type": "number", "min": 0.05, "max": 1, "default": 0.2 }, "lift": { "type": "number", "min": 0, "max": 1.5, "default": 0.4 } } },
+    "blob": { "doc": "A rounded lump", "args": { "long": { "type": "number", "min": 0.05, "max": 4, "default": 0.6 }, "tall": { "type": "number", "min": 0.05, "max": 4, "default": 0.5 }, "wide": { "type": "number", "min": 0.05, "max": 4, "default": 0.5 } } },
+    "spiral": { "doc": "A shell or horn that coils as it grows", "args": { "size": { "type": "number", "min": 0.05, "max": 3, "default": 0.5 }, "turns": { "type": "number", "min": 0.5, "max": 5, "default": 2.5 } } },
+    "limb": { "doc": "A tapering arm, leg, tail or neck", "args": { "long": { "type": "number", "min": 0.05, "max": 3, "default": 0.5 }, "thick": { "type": "number", "min": 0.01, "max": 0.6, "default": 0.1 }, "curl": { "type": "number", "min": -3, "max": 3, "default": 0.5 }, "count": { "type": "number", "min": 1, "max": 12, "default": 1 } } },
+    "stalks": {
+      "doc": "Eyes on bendy stalks, of the same kinds as eyes",
+      "args": {
+        "kind": { "options": ["bead", "tall", "wedge", "slit", "level", "heavy", "line", "almond", "hollow"], "default": null },
+        "count": { "type": "number", "min": 1, "max": 6, "default": 2 },
+        "long": { "type": "number", "min": 0.02, "max": 1.5, "default": 0.3 },
+        "eye": { "type": "number", "min": 0.02, "max": 0.5, "default": 0.1 }
+      }
+    },
+    "eyes": {
+      "doc": "Eyes set into the surface. Choose the kind first, it decides who this is",
+      "args": {
+        "kind": {
+          "options": ["bead", "tall", "wedge", "slit", "level", "heavy", "line", "almond", "hollow"], "default": null,
+          "doc": "What the eyes are like. Without it one is chosen that nobody else in the film has",
+          "docs": {
+            "bead": "Two small dark dots, far apart. Shy, simple, small",
+            "tall": "Two tall ovals that touch. Eager, loud, easily amazed",
+            "wedge": "Cut straight across the top, lower toward the nose. Sly or grim",
+            "slit": "An upright slit in a field of color. Cool and alert",
+            "level": "A lying bar that stays level with the horizon. Calm, strange, old",
+            "heavy": "Thick lids, half shut. Tired, not impressed",
+            "line": "One arc and one dot, drawn on the skin. Gentle",
+            "almond": "Long and dark, with a tail. Proud",
+            "hollow": "A dark hole with a light deep inside. For machines, stone and ghosts"
+          }
+        },
+        "count": { "type": "number", "min": 1, "max": 6, "default": 2, "doc": "1 sits in the middle, 6 is a crowd" },
+        "size": { "type": "number", "min": 0.02, "max": 0.5, "default": null, "doc": "Without it they fit the head" },
+        "apart": { "type": "number", "min": 0.1, "max": 2, "default": 0.7, "doc": "1.3 puts them on the sides" },
+        "tilt": { "type": "number", "min": -25, "max": 25, "default": null, "doc": "Degrees. Up is fierce, down is sad. Without it as the kind has it" }
+      }
+    },
+    "mouth": {
+      "doc": "A mouth that follows the mood",
+      "args": {
+        "kind": {
+          "options": ["line", "small", "long", "grin"], "default": null,
+          "doc": "Without it one that goes with the eyes",
+          "docs": {
+            "line": "One stroke",
+            "small": "A dot of a mouth, close under the eyes",
+            "long": "All the way around the head",
+            "grin": "Opens wide when it smiles"
+          }
+        },
+        "wide": { "type": "number", "min": 0.02, "max": 1, "default": 0.2 }
+      }
+    },
+    "spun": { "doc": "Any round shape, like on a lathe: a bell, a bottle, a bowl, a head. outline goes from top to bottom, each point is how far from the middle and how high. curl rolls a flat edge up at the sides", "args": { "outline": { "type": "outline", "default": "0 0.5, 0.2 0.44, 0.3 0.25, 0.22 0" }, "curl": { "type": "number", "min": 0, "max": 1, "default": 0 } } },
+    "arms": { "doc": "Soft arms all around a round body, a blob or a spun one. It stands and walks on them, waves, catches and gives with them", "args": { "count": { "type": "number", "min": 3, "max": 16, "default": 8 }, "long": { "type": "number", "min": 0.1, "max": 6, "default": 0.8 }, "thick": { "type": "number", "min": 0.02, "max": 1, "default": 0.17 }, "suckers": { "options": ["none", "some", "many"], "default": "none" } } },
+    "spots": { "doc": "Round marks on the skin", "args": { "count": { "type": "number", "min": 1, "max": 40, "default": 9 }, "size": { "type": "number", "min": 0.01, "max": 1, "default": 0.1 } } }
+  },
+  "verbs": {
+    "dozes": { "do": "doze", "doc": "Eyes closed, slow breathing" },
+    "wakes": { "do": "wake", "doc": "Opens its eyes" },
+    "startled": { "do": "startle", "doc": "Jumps, eyes wide" },
+    "smiles": { "do": "smile", "doc": "Happy face" },
+    "watches": { "do": "watch", "doc": "Turns and follows it with its eyes. Also: watches viewer, watches sky", "target": "any", "also": ["viewer", "sky"] },
+    "waves": { "do": "wave", "doc": "Raises an arm and waves: waves at dot", "word": "at", "target": "creature" },
+    "chases": { "do": "chase", "doc": "Runs after it", "target": "loose" },
+    "leaps": { "do": "leap", "doc": "Crouches and jumps" },
+    "catches": { "do": "catch", "doc": "Grabs it out of the air", "target": "loose" },
+    "wears": { "do": "wear", "doc": "Puts it on", "target": "loose" },
+    "gives": { "do": "give", "doc": "Hands it over: gives hat to dot", "target": "loose", "to": "creature" },
+    "lifts": { "do": "lift", "doc": "The wind gets under it: lifts off", "word": "off" },
+    "tumbles": { "do": "tumble", "doc": "Rolls through the air downwind", "word": "downwind" },
+    "glides": { "do": "glide", "doc": "Goes there and stops beside it, walking, sliding or hopping: glides to pip", "word": "to", "target": "any" },
+    "rolls": { "do": "roll", "doc": "Drives off along the ground, faster and faster, and its wheels turn", "ways": ["to", "around"], "toward": ["left", "right", "away", "closer"] },
+    "flies": { "do": "fly", "doc": "Takes off if it is on the ground, and flies on until told otherwise", "ways": ["to", "around", "over"], "toward": ["left", "right", "away", "closer"] },
+    "lands": { "do": "land", "doc": "Comes down and rolls to a stop" },
+    "stops": { "do": "stop", "doc": "Everything about it comes to rest" },
+    "faces": { "do": "face", "doc": "Turns on the spot", "ways": [""], "toward": ["left", "right", "away", "closer"] },
+    "turns": { "do": "turn", "doc": "Sets a part spinning, and all it drives: turns crank, or turns crank 2 times for 3s", "part": "turns", "times": true },
+    "opens": { "do": "open", "doc": "Moves a hinged, fanned, swivelled or sliding part to the end of its way: opens lid for 2s", "part": "moves" },
+    "closes": { "do": "close", "doc": "And back to the start", "part": "moves" },
+    "lights": { "do": "light", "doc": "A part made of light begins to shine: lights lamp", "part": "light" },
+    "dims": { "do": "dim", "doc": "And stops shining", "part": "light" },
+    "appears": { "do": "appear", "doc": "Comes onto the page at this moment, not at the start of the shot: appears, or appears letter by letter, word by word or line by line" },
+    "leaves": { "do": "leave", "doc": "Goes from the page before the shot is over" },
+    "counts": { "do": "count", "doc": "Every number in a text runs up to its value: counts from 0 for 2s. Nothing around it moves" }
+  },
+  "relations": {
+    "on": "Resting on it, or worn if it is a hat and that is a creature",
+    "under": "In its shade, toward the viewer",
+    "beside": "Next to it",
+    "left of": "Next to it, on the left of the picture",
+    "right of": "Next to it, on the right of the picture",
+    "behind": "Further from the viewer",
+    "in front of": "Closer to the viewer",
+    "far left of": "A walk away, on the left",
+    "far right of": "A walk away, on the right"
+  },
+  "spots": { "crest": "The top of the hill" },
+  "camera": {
+    "wide": "The whole place",
+    "medium": "Someone and what's around them",
+    "close": "A face, or two faces: close on pip and dot",
+    "side": "From the side, following whoever runs",
+    "tiny": "Someone very small in a big, empty picture. Never moves",
+    "low": "From the ground, looking up at someone",
+    "long": "From far away, with someone standing in front of a huge sun or moon, which has to be low. Never moves",
+    "over": "Past the back of one to the face of another: over dot on pip"
+  },
+  "colors": {
+    "coral": "#ee6a4d", "plum": "#8a4a86", "teal": "#2e8f8a", "mustard": "#dca12f", "ink": "#2c3660", "moss": "#5b6b35",
+    "wine": "#7d2740", "cream": "#f0dcb4", "red": "#c8372d", "sky": "#6fa8d6", "rose": "#e58fa0", "sand": "#d9b483", "mint": "#8fcfae", "snow": "#f4f1ea"
+  },
+  "reserved": ["film", "place", "make", "shot", "at", "title", "wind", "camera", "viewer", "sky", "crest", "page", "shows"]
+}

@@ -1,0 +1,25 @@
+# Words that exist, but not here
+film "Wrong place"
+place hill {
+  sky: day(moon: full)
+  far: hill
+  wind: gust(0.5)
+  oak: dusk
+  pip: slug
+  hat: bowler(skin: red)
+  at 1s elm: tree
+}
+shot a for 2s {
+  sky: night
+  camera: far
+  pip: wakes
+}
+#! 4: sun
+#! 5: headlands
+#! 6: breeze
+#! 7: sky
+#! 8: make
+#! 9: felt
+#! 10: shot
+#! 13: place
+#! 14: wide

@@ -1,0 +1,86 @@
+# Bit loves the moon, climbs the hill to be nearer to it,
+# and finds somebody just as round and white, who can smile back.
+
+film "Nearer" { seed: 12 }
+
+# Bit: a very small desert mouse, all ears and tail
+make jerboa {
+  moves: hops
+  size:  0.6
+  body:  blob(long: 0.75, tall: 0.65, wide: 0.6, color: mustard)
+  ears:  limb(long: 0.5, thick: 0.13, curl: 0.3, count: 2, color: coral) on top of body
+  eyes:  eyes(size: 0.17) on front of body
+  mouth: mouth(wide: 0.18) on front of body
+  tail:  limb(long: 1.1, thick: 0.05, curl: 1.4) on back of body
+  tuft:  blob(long: 0.2, tall: 0.16, wide: 0.16, color: cream) on top of tail
+  legs:  limb(long: 0.3, thick: 0.08, count: 2) under body
+}
+
+# Luna: asleep, she could be the moon itself, set down in the grass
+make moonling {
+  size:  1
+  body:  blob(long: 1.5, tall: 1.5, wide: 1.5, color: snow)
+  curl:  limb(long: 0.35, thick: 0.06, curl: 2) on top of body
+  eyes:  eyes(size: 0.16) on front of body
+  mouth: mouth(wide: 0.32) on front of body
+  tail:  blob(long: 0.25, tall: 0.25, wide: 0.25) on back of body
+  feet:  limb(long: 0.18, thick: 0.15, count: 4, color: rose) under body
+}
+
+place moon_hill {
+  sky:   night(moon: full, stars: few, clouds: none)
+  far:   sea, headlands(1)
+  land:  hill(flowers: some)
+  wind:  breeze(0.15)
+  birch: tree(kind: birch, age: 40) on crest
+  luna:  moonling left of birch
+  bit:   jerboa far right of birch
+}
+
+# Everybody sleeps, only the moon is up
+shot asleep for 4s {
+  camera: wide on birch, drifts toward bit
+  bit:    dozes
+  luna:   dozes
+  at 0.7s title: "Nearer" in sky
+}
+
+# Bit opens its eyes, and it happens
+shot moonstruck for 4.5s {
+  camera: close on bit
+  at 0.6s bit: wakes
+  at 1.6s bit: watches sky
+  at 2.9s bit: smiles
+}
+
+# Up the hill, to be nearer
+shot climb for 5.5s {
+  camera: side on bit
+  at 0.4s bit: glides to birch
+}
+
+# At the top the moon is as far as ever. But there is another one
+shot top for 5s {
+  camera: medium on bit and luna
+  bit:    watches sky
+  at 1.3s bit: watches luna
+  at 2.2s bit: glides to luna
+}
+
+# This one opens its eyes
+shot answer for 5s {
+  camera: close on bit and luna
+  wind:   calm
+  bit:    watches luna
+  at 0.8s luna: wakes
+  at 1.7s luna: watches bit
+  at 3.0s luna: smiles
+}
+
+# They look at the moon together, until Bit has something better to look at
+shot together for 5s {
+  camera: medium on bit and luna
+  luna:   watches sky
+  bit:    watches sky
+  at 2.6s bit: watches luna
+}

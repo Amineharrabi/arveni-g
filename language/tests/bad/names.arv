@@ -1,0 +1,13 @@
+film "Names"
+make sky { body: blob }
+make snail { title: blob }
+place at { oak: tree }
+shot wind for 1s { }
+film "Again"
+place there { elm: tree }
+#! 2: sky
+#! 3: title
+#! 4: at
+#! 5: wind
+#! 6: one film
+#! 7: one place

@@ -1,0 +1,32 @@
+# Blocks can come in any order, and things may refer to things written later
+shot first for 1.5s { }
+place cove {
+  sky: night
+  far: headlands(3), sea
+  wind: calm
+  hat: bowler on pip
+  pip: octopus far left of tree1
+  tree1: tree(age: 20, kind: pine)
+}
+film "Order" { fps: 30
+  size: 1080x1920 }
+shot second for 2.5s { camera: close on pip and hat }
+#= size [1080, 1920]
+#= fps 30
+#= dur 4
+#= place.sky.time "night"
+#= place.sky.moon "full"
+#= place.sky.stars "many"
+#= place.sea true
+#= place.headlands 3
+#= place.breeze 0.05
+#= place.things.0.at ["on", "pip"]
+#= place.things.1.at ["farleftof", "tree1"]
+#= place.things.1.make "octopus"
+#= place.things.2.species "pine"
+#= place.things.2.at null
+#= shots.0.name "first"
+#= shots.0.camera.frame "wide"
+#= shots.0.camera.on ["hat"]
+#= shots.1.start 1.5
+#= shots.1.camera.on ["pip", "hat"]

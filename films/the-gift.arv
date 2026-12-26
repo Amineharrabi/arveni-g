@@ -1,0 +1,57 @@
+# The Gift
+# Pip has a hat. Dot has a cold head. The snail is invented right here, in the script.
+
+film "The Gift" {
+  seed: 23
+}
+
+make snail {
+  moves: glides
+  size:  0.8
+  body:  slug(long: 1.2, thick: 0.2, lift: 0.5, color: sand)
+  shell: spiral(size: 0.5, turns: 2.5, color: plum) on top of body
+  eyes:  stalks(long: 0.3, eye: 0.1) on front of body
+  mouth: mouth(wide: 0.16) on front of body
+}
+
+place moonlit_hill {
+  sky:  night(moon: full, stars: many)
+  far:  sea, headlands(2)
+  land: hill(grass: long, flowers: many)
+  wind: breeze(0.15)
+
+  birch: tree(kind: birch, age: 40) on crest
+  pip:   octopus(skin: coral) under birch
+  hat:   bowler(felt: wine, band: cream) on pip
+  dot:   snail far left of pip
+}
+
+shot night for 5s {
+  camera: wide on birch, drifts toward pip
+  pip:    watches sky
+  at 0.8s title: "The Gift" in sky, arrives letter by letter
+}
+
+shot hello for 5.5s {
+  camera: medium on dot and pip
+  dot:    glides to pip
+  at 1.6s pip: watches dot
+  at 2.6s pip: waves at dot
+  at 3.6s dot: watches pip
+}
+
+shot give for 6.5s {
+  camera: close on dot and pip
+  dot:    watches hat
+  pip:    watches dot
+  at 1.6s pip: gives hat to dot
+  at 3.8s dot: smiles
+  at 4.2s pip: smiles
+}
+
+shot goodnight for 4s {
+  camera: wide on dot and pip
+  dot:    watches sky
+  pip:    watches sky
+  at 1.0s wind: gust(0.3) for 2s
+}

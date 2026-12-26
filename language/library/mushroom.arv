@@ -1,0 +1,7 @@
+# Red with white dots, and nobody should eat it
+make mushroom(cap: coral) {
+  size:  0.8
+  stem:  spun(outline: "0.1 0.6, 0.11 0.3, 0.17 0", color: cream)
+  cap:   spun(outline: "0 0.42, 0.2 0.38, 0.38 0.24, 0.46 0.06, 0.4 0, 0.1 0.03", color: cap) on top of stem
+  dots:  spots(count: 9, size: 0.09, color: snow) on cap
+}

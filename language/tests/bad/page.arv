@@ -1,0 +1,43 @@
+film "Page gone wrong"
+make bell { cup: ball(size: 0.4) }
+place sheet {
+  page:  page(margins: 80)
+  sky:   dusk
+  oak:   tree
+  head:  text(size: 40) at left margin
+  a:     text("hello", size: 40) on top of head
+  b:     text("hello") 40 under c
+  c:     text("hello") in column 14
+  d:     rule(thin: 2) at bottom margin
+  e:     text("hello", weight: heavy)
+  bell:  bell in left half
+}
+shot one for 3s {
+  camera: wide
+  shows: a, bell, zebra
+  at 1s a: counts from 0
+  at 1s bell: flies left
+  at 1s d: turns 40
+}
+shot two for 3s {
+  title: "Hello"
+  wind:  gust(0.8)
+  at 1s a: smiles
+}
+#! 4: Did you mean "margin"
+#! 5: no sky
+#! 6: landscape
+#! 7: quotes
+#! 8: at left margin
+#! 9: above this line
+#! 10: no column 14
+#! 11: thick
+#! 12: bold
+#! 16: no camera
+#! 17: zebra
+#! 18: no number
+#! 19: flies
+#! 20: Which color
+#! 23: On a page
+#! 24: no wind
+#! 25: smiles

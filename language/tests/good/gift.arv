@@ -1,0 +1,26 @@
+film "Gift"
+place hill {
+  pip: octopus
+  dot: octopus(size: big, skin: teal) right of pip
+  hat: bowler on pip
+}
+shot a for 4s {
+  camera: close on pip and dot
+  pip: watches dot
+  at 1s pip: waves at dot
+  at 2s pip: gives hat to dot
+  at 3s hat: lifts off
+}
+shot b for 3s {
+  dot: chases hat
+  at 1s dot: catches hat
+  at 2s dot: gives hat to pip
+}
+#= place.things.1.make "octopus(size: big, skin: teal)"
+#= place.things.1.at ["rightof", "pip"]
+#= shots.0.events.1.do "wave"
+#= shots.0.events.1.target "dot"
+#= shots.0.events.2.do "give"
+#= shots.0.events.2.target "hat"
+#= shots.0.events.2.to "dot"
+#= shots.1.events.2.to "pip"

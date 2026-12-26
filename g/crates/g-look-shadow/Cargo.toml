@@ -1,0 +1,18 @@
+[package]
+name = "g-look-shadow"
+description = "Dyed puppets of hide and card behind a glowing cloth"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+g-render.workspace = true
+g-draw.workspace = true
+bytemuck.workspace = true
+rayon.workspace = true
+wgpu = { version = "31", default-features = false }
+
+[dev-dependencies]
+g-world.workspace = true

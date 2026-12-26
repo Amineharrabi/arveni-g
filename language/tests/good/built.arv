@@ -1,0 +1,53 @@
+film "Built"
+make gear {
+  rim:    ring(size: 0.5, facing: left, of: metal)
+  hub:    ball(size: 0.1) in middle of rim
+  spokes: bar(thick: 0.02, color: #ff8800) from hub to rim, 6 around
+}
+make machine {
+  base:  box(long: 1, tall: 0.2, wide: 0.4, of: wood)
+  lid:   box(long: 1, tall: 0.05, wide: 0.4) on top of base
+  post:  bar(long: 0.6, lean: -20) 0.3 behind lid, on top of base
+  big:   gear 0.5 above base, 0.4 left of base
+  small: gear(size: 0.5) 0.4 in front of big
+  belt:  band(of: cloth) around big and small
+  legs:  bar(long: 0.3) under base, 3 along, on both sides
+  lamp:  ball(of: light) on top of post
+  strut: bar from top of post to hub of big
+  sail:  sheet(of: cloth) across post and strut
+  lid:   hinges on back of base from 0 to 100
+  big:   turns, drives small 2 times
+  small: turns on base
+}
+place hill {
+  oak: tree on crest
+  it:  machine left of oak
+}
+shot a for 4s {
+  camera: close on hub of big of it
+  at 1s it: turns big 2 times for 1.5s, opens lid
+  at 2s it: lights
+  at 3s it: rolls to oak
+}
+#= makes.0.built true
+#= makes.0.parts.0.shape "ring"
+#= makes.0.parts.0.of "metal"
+#= makes.0.parts.0.facing "left"
+#= makes.0.parts.2.copies.around 6
+#= makes.0.parts.2.color.rgb [1, 0.5333333333333333, 0]
+#= makes.1.parts.4.shape "made"
+#= makes.1.parts.4.make "gear"
+#= makes.1.parts.4.size 0.5
+#= makes.1.parts.6.copies {"around": 0, "along": 3, "both": true}
+#= makes.1.joints.0.how "hinges"
+#= makes.1.joints.0.to 100
+#= makes.1.drives.0 {"from": "big", "to": "small", "times": 2}
+#= shots.0.camera.on ["it/big/hub"]
+#= shots.0.events.0.do "turn"
+#= shots.0.events.0.part "big"
+#= shots.0.events.0.times 2
+#= shots.0.events.0.dur 1.5
+#= shots.0.events.1.do "open"
+#= shots.0.events.1.part "lid"
+#= shots.0.events.2.part "lamp"
+#= shots.0.events.3.do "roll"

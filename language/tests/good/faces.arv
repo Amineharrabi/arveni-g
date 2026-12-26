@@ -1,0 +1,31 @@
+# Eyes and mouths of every kind, and what the reader fills in
+#= makes.0.parts.1.kind "slit"
+#= makes.0.parts.1.count 1
+#= makes.0.parts.1.size null
+#= makes.0.parts.1.tilt -10
+#= makes.0.parts.2.kind "line"
+#= makes.0.parts.2.chosen true
+#= makes.1.parts.1.kind "heavy"
+#= makes.1.parts.1.chosen true
+#= makes.1.parts.1.count 2
+#= makes.1.parts.2.kind "grin"
+#= shots.0.events.0.do "smile"
+film "Faces"
+make ada {
+  body:  blob
+  eyes:  eyes(kind: slit, count: 1, tilt: -10, color: mint) on front of body
+  mouth: mouth on front of body
+}
+make bo {
+  body:  slug
+  eyes:  stalks on front of body
+  mouth: mouth(kind: grin) on front of body
+}
+place p {
+  a: ada
+  b: bo
+}
+shot s for 3s {
+  # eyes are enough to smile with
+  a: smiles
+}

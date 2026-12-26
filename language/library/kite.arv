@@ -1,0 +1,9 @@
+# Two sticks, some cloth, and a tail with bows
+make kite(cloth: mustard) {
+  moves:  tumbles
+  size:   0.9
+  hub:    disc(size: 0.04, thick: 0.02, facing: front, of: wood)
+  sticks: bar(long: 0.4, thick: 0.016, facing: up, of: wood) on top of hub, 4 around
+  cloth:  sheet(of: cloth, color: cloth) across sticks
+  tail:   limb(long: 0.8, thick: 0.012, curl: 1.2, color: ink) 0.4 below hub
+}

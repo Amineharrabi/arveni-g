@@ -1,0 +1,1062 @@
+film "The Flying Bicycle" { seed: 3 }
+
+make rest0 {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of hub
+  r1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of hub
+  r2: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.0, color: sand) on front of hub
+  r4: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on front of hub
+  r5: limb(long: 0.44, thick: 0.01, curl: -2.3, color: sand) on front of hub
+  r6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r7: limb(long: 0.42, thick: 0.01, curl: -2.0, color: sand) on back of hub
+  r8: limb(long: 0.36, thick: 0.01, curl: -0.84, color: sand) on back of hub
+  r9: limb(long: 0.35, thick: 0.01, curl: 0.31, color: sand) on back of hub
+  r10: limb(long: 0.38, thick: 0.01, curl: 1.46, color: sand) on back of hub
+  r11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of axle
+  q1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of axle
+  q2: limb(long: 0.41, thick: 0.01, curl: 1.92, color: sand) on front of axle
+  q3: limb(long: 0.36, thick: 0.01, curl: 0.77, color: sand) on front of axle
+  q4: limb(long: 0.35, thick: 0.01, curl: -0.38, color: sand) on front of axle
+  q5: limb(long: 0.39, thick: 0.01, curl: -1.54, color: sand) on front of axle
+  q6: limb(long: 0.48, thick: 0.01, curl: -2.69, color: sand) on front of axle
+  q7: limb(long: 0.49, thick: 0.01, curl: -2.73, color: sand) on back of axle
+  q8: limb(long: 0.39, thick: 0.01, curl: -1.57, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: -0.42, color: sand) on back of axle
+  q10: limb(long: 0.36, thick: 0.01, curl: 0.73, color: sand) on back of axle
+  q11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.17, thick: 0.03, curl: 0.0, color: ink) on top of gear
+  armb: blob(long: 0.05, tall: 0.17, wide: 0.05, color: ink) under gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) under armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  cloth: limb(long: 0.8, thick: 0.12, curl: 0.4, count: 4, color: cream) on back of spar
+  ribs: limb(long: 0.95, thick: 0.03, curl: 0.4, count: 4, color: wine) on back of spar
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make rest1 {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.29, color: sand) on top of hub
+  r1: limb(long: 0.38, thick: 0.01, curl: 1.44, color: sand) on top of hub
+  r2: limb(long: 0.36, thick: 0.01, curl: 0.86, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.29, color: sand) on front of hub
+  r4: limb(long: 0.38, thick: 0.01, curl: -1.44, color: sand) on front of hub
+  r5: limb(long: 0.47, thick: 0.01, curl: -2.59, color: sand) on front of hub
+  r6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of hub
+  r7: limb(long: 0.4, thick: 0.01, curl: -1.71, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: -0.56, color: sand) on back of hub
+  r9: limb(long: 0.36, thick: 0.01, curl: 0.6, color: sand) on back of hub
+  r10: limb(long: 0.4, thick: 0.01, curl: 1.75, color: sand) on back of hub
+  r11: limb(long: 0.36, thick: 0.01, curl: -0.86, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.29, color: sand) on top of axle
+  q1: limb(long: 0.38, thick: 0.01, curl: 1.44, color: sand) on top of axle
+  q2: limb(long: 0.39, thick: 0.01, curl: 1.63, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: 0.48, color: sand) on front of axle
+  q4: limb(long: 0.36, thick: 0.01, curl: -0.67, color: sand) on front of axle
+  q5: limb(long: 0.4, thick: 0.01, curl: -1.82, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.45, thick: 0.01, curl: -2.44, color: sand) on back of axle
+  q8: limb(long: 0.38, thick: 0.01, curl: -1.29, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: -0.13, color: sand) on back of axle
+  q10: limb(long: 0.37, thick: 0.01, curl: 1.02, color: sand) on back of axle
+  q11: limb(long: 0.36, thick: 0.01, curl: -0.86, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.19, thick: 0.03, curl: 1.73, color: ink) on top of gear
+  armb: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on back of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  cloth: limb(long: 0.8, thick: 0.12, curl: 0.4, count: 4, color: cream) on back of spar
+  ribs: limb(long: 0.95, thick: 0.03, curl: 0.4, count: 4, color: wine) on back of spar
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make rest2 {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on top of hub
+  r1: limb(long: 0.4, thick: 0.01, curl: 1.73, color: sand) on top of hub
+  r2: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on front of hub
+  r4: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on front of hub
+  r5: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 0.47, thick: 0.01, curl: -2.57, color: sand) on back of hub
+  r7: limb(long: 0.38, thick: 0.01, curl: -1.42, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: -0.27, color: sand) on back of hub
+  r9: limb(long: 0.36, thick: 0.01, curl: 0.88, color: sand) on back of hub
+  r10: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on top of hub
+  r11: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on top of axle
+  q1: limb(long: 0.4, thick: 0.01, curl: 1.73, color: sand) on top of axle
+  q2: limb(long: 0.38, thick: 0.01, curl: 1.34, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: 0.19, color: sand) on front of axle
+  q4: limb(long: 0.36, thick: 0.01, curl: -0.96, color: sand) on front of axle
+  q5: limb(long: 0.42, thick: 0.01, curl: -2.11, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.43, thick: 0.01, curl: -2.15, color: sand) on back of axle
+  q8: limb(long: 0.36, thick: 0.01, curl: -1.0, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: 0.15, color: sand) on back of axle
+  q10: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on top of axle
+  q11: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.17, thick: 0.03, curl: -0.0, color: ink) on front of gear
+  armb: limb(long: 0.17, thick: 0.03, curl: 0.0, color: ink) on back of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  cloth: limb(long: 0.8, thick: 0.12, curl: 0.4, count: 4, color: cream) on back of spar
+  ribs: limb(long: 0.95, thick: 0.03, curl: 0.4, count: 4, color: wine) on back of spar
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make rest3 {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.36, thick: 0.01, curl: 0.86, color: sand) on top of hub
+  r1: limb(long: 0.38, thick: 0.01, curl: 1.44, color: sand) on front of hub
+  r2: limb(long: 0.35, thick: 0.01, curl: 0.29, color: sand) on front of hub
+  r3: limb(long: 0.36, thick: 0.01, curl: -0.86, color: sand) on front of hub
+  r4: limb(long: 0.42, thick: 0.01, curl: -2.02, color: sand) on front of hub
+  r5: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 0.44, thick: 0.01, curl: -2.28, color: sand) on back of hub
+  r7: limb(long: 0.37, thick: 0.01, curl: -1.13, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: 0.02, color: sand) on back of hub
+  r9: limb(long: 0.37, thick: 0.01, curl: 1.17, color: sand) on back of hub
+  r10: limb(long: 0.38, thick: 0.01, curl: -1.44, color: sand) on top of hub
+  r11: limb(long: 0.35, thick: 0.01, curl: -0.29, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.36, thick: 0.01, curl: 0.86, color: sand) on top of axle
+  q1: limb(long: 0.43, thick: 0.01, curl: 2.21, color: sand) on front of axle
+  q2: limb(long: 0.37, thick: 0.01, curl: 1.06, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: -0.1, color: sand) on front of axle
+  q4: limb(long: 0.37, thick: 0.01, curl: -1.25, color: sand) on front of axle
+  q5: limb(long: 0.45, thick: 0.01, curl: -2.4, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.41, thick: 0.01, curl: -1.86, color: sand) on back of axle
+  q8: limb(long: 0.36, thick: 0.01, curl: -0.71, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: 0.44, color: sand) on back of axle
+  q10: limb(long: 0.38, thick: 0.01, curl: -1.44, color: sand) on top of axle
+  q11: limb(long: 0.35, thick: 0.01, curl: -0.29, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on front of gear
+  armb: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on top of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  cloth: limb(long: 0.8, thick: 0.12, curl: 0.4, count: 4, color: cream) on back of spar
+  ribs: limb(long: 0.95, thick: 0.03, curl: 0.4, count: 4, color: wine) on back of spar
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make closed {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of hub
+  r1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of hub
+  r2: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.0, color: sand) on front of hub
+  r4: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on front of hub
+  r5: limb(long: 0.44, thick: 0.01, curl: -2.3, color: sand) on front of hub
+  r6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r7: limb(long: 0.42, thick: 0.01, curl: -2.0, color: sand) on back of hub
+  r8: limb(long: 0.36, thick: 0.01, curl: -0.84, color: sand) on back of hub
+  r9: limb(long: 0.35, thick: 0.01, curl: 0.31, color: sand) on back of hub
+  r10: limb(long: 0.38, thick: 0.01, curl: 1.46, color: sand) on back of hub
+  r11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of axle
+  q1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of axle
+  q2: limb(long: 0.41, thick: 0.01, curl: 1.92, color: sand) on front of axle
+  q3: limb(long: 0.36, thick: 0.01, curl: 0.77, color: sand) on front of axle
+  q4: limb(long: 0.35, thick: 0.01, curl: -0.38, color: sand) on front of axle
+  q5: limb(long: 0.39, thick: 0.01, curl: -1.54, color: sand) on front of axle
+  q6: limb(long: 0.48, thick: 0.01, curl: -2.69, color: sand) on front of axle
+  q7: limb(long: 0.49, thick: 0.01, curl: -2.73, color: sand) on back of axle
+  q8: limb(long: 0.39, thick: 0.01, curl: -1.57, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: -0.42, color: sand) on back of axle
+  q10: limb(long: 0.36, thick: 0.01, curl: 0.73, color: sand) on back of axle
+  q11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.17, thick: 0.03, curl: 0.0, color: ink) on top of gear
+  armb: blob(long: 0.05, tall: 0.17, wide: 0.05, color: ink) under gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) under armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: 1.8, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make half {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.38, color: sand) on top of hub
+  r1: limb(long: 0.39, thick: 0.01, curl: 1.54, color: sand) on top of hub
+  r2: limb(long: 0.36, thick: 0.01, curl: 0.77, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.38, color: sand) on front of hub
+  r4: limb(long: 0.39, thick: 0.01, curl: -1.54, color: sand) on front of hub
+  r5: limb(long: 0.48, thick: 0.01, curl: -2.69, color: sand) on front of hub
+  r6: limb(long: 0.49, thick: 0.01, curl: -2.76, color: sand) on back of hub
+  r7: limb(long: 0.39, thick: 0.01, curl: -1.61, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: -0.46, color: sand) on back of hub
+  r9: limb(long: 0.36, thick: 0.01, curl: 0.69, color: sand) on back of hub
+  r10: limb(long: 0.41, thick: 0.01, curl: -1.92, color: sand) on top of hub
+  r11: limb(long: 0.36, thick: 0.01, curl: -0.77, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.38, color: sand) on top of axle
+  q1: limb(long: 0.39, thick: 0.01, curl: 1.54, color: sand) on top of axle
+  q2: limb(long: 0.39, thick: 0.01, curl: 1.54, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: 0.38, color: sand) on front of axle
+  q4: limb(long: 0.36, thick: 0.01, curl: -0.77, color: sand) on front of axle
+  q5: limb(long: 0.41, thick: 0.01, curl: -1.92, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.44, thick: 0.01, curl: -2.34, color: sand) on back of axle
+  q8: limb(long: 0.37, thick: 0.01, curl: -1.19, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: -0.04, color: sand) on back of axle
+  q10: limb(long: 0.41, thick: 0.01, curl: -1.92, color: sand) on top of axle
+  q11: limb(long: 0.36, thick: 0.01, curl: -0.77, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.19, thick: 0.03, curl: 1.73, color: ink) on top of gear
+  armb: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on back of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: 0.8, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make nose {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.75, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.36, thick: 0.01, curl: 0.77, color: sand) on top of hub
+  r1: limb(long: 0.41, thick: 0.01, curl: 1.92, color: sand) on top of hub
+  r2: limb(long: 0.35, thick: 0.01, curl: 0.38, color: sand) on front of hub
+  r3: limb(long: 0.36, thick: 0.01, curl: -0.77, color: sand) on front of hub
+  r4: limb(long: 0.41, thick: 0.01, curl: -1.92, color: sand) on front of hub
+  r5: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 0.45, thick: 0.01, curl: -2.38, color: sand) on back of hub
+  r7: limb(long: 0.37, thick: 0.01, curl: -1.23, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: -0.08, color: sand) on back of hub
+  r9: limb(long: 0.37, thick: 0.01, curl: 1.08, color: sand) on back of hub
+  r10: limb(long: 0.39, thick: 0.01, curl: -1.54, color: sand) on top of hub
+  r11: limb(long: 0.35, thick: 0.01, curl: -0.38, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.6, thick: 0.05, curl: -0.9, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.36, thick: 0.01, curl: 0.77, color: sand) on top of axle
+  q1: limb(long: 0.41, thick: 0.01, curl: 1.92, color: sand) on top of axle
+  q2: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: -0.0, color: sand) on front of axle
+  q4: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on front of axle
+  q5: limb(long: 0.44, thick: 0.01, curl: -2.3, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.41, thick: 0.01, curl: -1.96, color: sand) on back of axle
+  q8: limb(long: 0.36, thick: 0.01, curl: -0.81, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: 0.35, color: sand) on back of axle
+  q10: limb(long: 0.39, thick: 0.01, curl: -1.54, color: sand) on top of axle
+  q11: limb(long: 0.35, thick: 0.01, curl: -0.38, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on front of gear
+  armb: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on top of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: -0.1, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make off {
+  size: 1.5
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  pole: limb(long: 0.7, thick: 0.01, curl: 0, color: sky) under body
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on top of hub
+  r1: limb(long: 0.4, thick: 0.01, curl: 1.73, color: sand) on top of hub
+  r2: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on front of hub
+  r4: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on front of hub
+  r5: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 0.47, thick: 0.01, curl: -2.57, color: sand) on back of hub
+  r7: limb(long: 0.38, thick: 0.01, curl: -1.42, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: -0.27, color: sand) on back of hub
+  r9: limb(long: 0.36, thick: 0.01, curl: 0.88, color: sand) on back of hub
+  r10: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on top of hub
+  r11: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on top of axle
+  q1: limb(long: 0.4, thick: 0.01, curl: 1.73, color: sand) on top of axle
+  q2: limb(long: 0.38, thick: 0.01, curl: 1.34, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: 0.19, color: sand) on front of axle
+  q4: limb(long: 0.36, thick: 0.01, curl: -0.96, color: sand) on front of axle
+  q5: limb(long: 0.42, thick: 0.01, curl: -2.11, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.43, thick: 0.01, curl: -2.15, color: sand) on back of axle
+  q8: limb(long: 0.36, thick: 0.01, curl: -1.0, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: 0.15, color: sand) on back of axle
+  q10: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on top of axle
+  q11: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.17, thick: 0.03, curl: -0.0, color: ink) on front of gear
+  armb: limb(long: 0.17, thick: 0.03, curl: 0.0, color: ink) on back of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: 0.5, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make flya {
+  size: 2
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  pole: limb(long: 3, thick: 0.01, curl: 0, color: sky) under body
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of hub
+  r1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of hub
+  r2: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.0, color: sand) on front of hub
+  r4: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on front of hub
+  r5: limb(long: 0.44, thick: 0.01, curl: -2.3, color: sand) on front of hub
+  r6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r7: limb(long: 0.42, thick: 0.01, curl: -2.0, color: sand) on back of hub
+  r8: limb(long: 0.36, thick: 0.01, curl: -0.84, color: sand) on back of hub
+  r9: limb(long: 0.35, thick: 0.01, curl: 0.31, color: sand) on back of hub
+  r10: limb(long: 0.38, thick: 0.01, curl: 1.46, color: sand) on back of hub
+  r11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of axle
+  q1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of axle
+  q2: limb(long: 0.41, thick: 0.01, curl: 1.92, color: sand) on front of axle
+  q3: limb(long: 0.36, thick: 0.01, curl: 0.77, color: sand) on front of axle
+  q4: limb(long: 0.35, thick: 0.01, curl: -0.38, color: sand) on front of axle
+  q5: limb(long: 0.39, thick: 0.01, curl: -1.54, color: sand) on front of axle
+  q6: limb(long: 0.48, thick: 0.01, curl: -2.69, color: sand) on front of axle
+  q7: limb(long: 0.49, thick: 0.01, curl: -2.73, color: sand) on back of axle
+  q8: limb(long: 0.39, thick: 0.01, curl: -1.57, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: -0.42, color: sand) on back of axle
+  q10: limb(long: 0.36, thick: 0.01, curl: 0.73, color: sand) on back of axle
+  q11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.17, thick: 0.03, curl: 0.0, color: ink) on top of gear
+  armb: blob(long: 0.05, tall: 0.17, wide: 0.05, color: ink) under gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) under armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: 0.9, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make flyb {
+  size: 2
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  pole: limb(long: 3, thick: 0.01, curl: 0, color: sky) under body
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.29, color: sand) on top of hub
+  r1: limb(long: 0.38, thick: 0.01, curl: 1.44, color: sand) on top of hub
+  r2: limb(long: 0.36, thick: 0.01, curl: 0.86, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.29, color: sand) on front of hub
+  r4: limb(long: 0.38, thick: 0.01, curl: -1.44, color: sand) on front of hub
+  r5: limb(long: 0.47, thick: 0.01, curl: -2.59, color: sand) on front of hub
+  r6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of hub
+  r7: limb(long: 0.4, thick: 0.01, curl: -1.71, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: -0.56, color: sand) on back of hub
+  r9: limb(long: 0.36, thick: 0.01, curl: 0.6, color: sand) on back of hub
+  r10: limb(long: 0.4, thick: 0.01, curl: 1.75, color: sand) on back of hub
+  r11: limb(long: 0.36, thick: 0.01, curl: -0.86, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.29, color: sand) on top of axle
+  q1: limb(long: 0.38, thick: 0.01, curl: 1.44, color: sand) on top of axle
+  q2: limb(long: 0.39, thick: 0.01, curl: 1.63, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: 0.48, color: sand) on front of axle
+  q4: limb(long: 0.36, thick: 0.01, curl: -0.67, color: sand) on front of axle
+  q5: limb(long: 0.4, thick: 0.01, curl: -1.82, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.45, thick: 0.01, curl: -2.44, color: sand) on back of axle
+  q8: limb(long: 0.38, thick: 0.01, curl: -1.29, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: -0.13, color: sand) on back of axle
+  q10: limb(long: 0.37, thick: 0.01, curl: 1.02, color: sand) on back of axle
+  q11: limb(long: 0.36, thick: 0.01, curl: -0.86, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.19, thick: 0.03, curl: 1.73, color: ink) on top of gear
+  armb: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on back of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: 0.4, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make flyc {
+  size: 2
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  pole: limb(long: 3, thick: 0.01, curl: 0, color: sky) under body
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on top of hub
+  r1: limb(long: 0.4, thick: 0.01, curl: 1.73, color: sand) on top of hub
+  r2: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on front of hub
+  r4: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on front of hub
+  r5: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 0.47, thick: 0.01, curl: -2.57, color: sand) on back of hub
+  r7: limb(long: 0.38, thick: 0.01, curl: -1.42, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: -0.27, color: sand) on back of hub
+  r9: limb(long: 0.36, thick: 0.01, curl: 0.88, color: sand) on back of hub
+  r10: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on top of hub
+  r11: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.58, color: sand) on top of axle
+  q1: limb(long: 0.4, thick: 0.01, curl: 1.73, color: sand) on top of axle
+  q2: limb(long: 0.38, thick: 0.01, curl: 1.34, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: 0.19, color: sand) on front of axle
+  q4: limb(long: 0.36, thick: 0.01, curl: -0.96, color: sand) on front of axle
+  q5: limb(long: 0.42, thick: 0.01, curl: -2.11, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.43, thick: 0.01, curl: -2.15, color: sand) on back of axle
+  q8: limb(long: 0.36, thick: 0.01, curl: -1.0, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: 0.15, color: sand) on back of axle
+  q10: limb(long: 0.4, thick: 0.01, curl: -1.73, color: sand) on top of axle
+  q11: limb(long: 0.35, thick: 0.01, curl: -0.58, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.17, thick: 0.03, curl: -0.0, color: ink) on front of gear
+  armb: limb(long: 0.17, thick: 0.03, curl: 0.0, color: ink) on back of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: -0.1, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make flyd {
+  size: 2
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  pole: limb(long: 3, thick: 0.01, curl: 0, color: sky) under body
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.36, thick: 0.01, curl: 0.86, color: sand) on top of hub
+  r1: limb(long: 0.38, thick: 0.01, curl: 1.44, color: sand) on front of hub
+  r2: limb(long: 0.35, thick: 0.01, curl: 0.29, color: sand) on front of hub
+  r3: limb(long: 0.36, thick: 0.01, curl: -0.86, color: sand) on front of hub
+  r4: limb(long: 0.42, thick: 0.01, curl: -2.02, color: sand) on front of hub
+  r5: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 0.44, thick: 0.01, curl: -2.28, color: sand) on back of hub
+  r7: limb(long: 0.37, thick: 0.01, curl: -1.13, color: sand) on back of hub
+  r8: limb(long: 0.35, thick: 0.01, curl: 0.02, color: sand) on back of hub
+  r9: limb(long: 0.37, thick: 0.01, curl: 1.17, color: sand) on back of hub
+  r10: limb(long: 0.38, thick: 0.01, curl: -1.44, color: sand) on top of hub
+  r11: limb(long: 0.35, thick: 0.01, curl: -0.29, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.36, thick: 0.01, curl: 0.86, color: sand) on top of axle
+  q1: limb(long: 0.43, thick: 0.01, curl: 2.21, color: sand) on front of axle
+  q2: limb(long: 0.37, thick: 0.01, curl: 1.06, color: sand) on front of axle
+  q3: limb(long: 0.35, thick: 0.01, curl: -0.1, color: sand) on front of axle
+  q4: limb(long: 0.37, thick: 0.01, curl: -1.25, color: sand) on front of axle
+  q5: limb(long: 0.45, thick: 0.01, curl: -2.4, color: sand) on front of axle
+  q6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on back of axle
+  q7: limb(long: 0.41, thick: 0.01, curl: -1.86, color: sand) on back of axle
+  q8: limb(long: 0.36, thick: 0.01, curl: -0.71, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: 0.44, color: sand) on back of axle
+  q10: limb(long: 0.38, thick: 0.01, curl: -1.44, color: sand) on top of axle
+  q11: limb(long: 0.35, thick: 0.01, curl: -0.29, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on front of gear
+  armb: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on top of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: 0.4, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make big {
+  size: 3
+  body: slug(long: 1.1, thick: 0.05, lift: 0.6, color: mustard)
+  hub: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on back of body
+  rstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of hub
+  r1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of hub
+  r2: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on front of hub
+  r3: limb(long: 0.35, thick: 0.01, curl: -0.0, color: sand) on front of hub
+  r4: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on front of hub
+  r5: limb(long: 0.44, thick: 0.01, curl: -2.3, color: sand) on front of hub
+  r6: limb(long: 0.5, thick: 0.01, curl: -2.79, color: sand) on front of hub
+  r7: limb(long: 0.42, thick: 0.01, curl: -2.0, color: sand) on back of hub
+  r8: limb(long: 0.36, thick: 0.01, curl: -0.84, color: sand) on back of hub
+  r9: limb(long: 0.35, thick: 0.01, curl: 0.31, color: sand) on back of hub
+  r10: limb(long: 0.38, thick: 0.01, curl: 1.46, color: sand) on back of hub
+  r11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of hub
+  rrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of rstay
+  fork: limb(long: 0.8, thick: 0.05, curl: -1.3, color: mustard) on front of body
+  axle: blob(long: 0.1, tall: 0.1, wide: 0.14, color: ink) on top of fork
+  qstay: limb(long: 0.33, thick: 0.03, curl: 0, color: mustard) on top of axle
+  q0: limb(long: 0.35, thick: 0.01, curl: 0.0, color: sand) on top of axle
+  q1: limb(long: 0.37, thick: 0.01, curl: 1.15, color: sand) on top of axle
+  q2: limb(long: 0.41, thick: 0.01, curl: 1.92, color: sand) on front of axle
+  q3: limb(long: 0.36, thick: 0.01, curl: 0.77, color: sand) on front of axle
+  q4: limb(long: 0.35, thick: 0.01, curl: -0.38, color: sand) on front of axle
+  q5: limb(long: 0.39, thick: 0.01, curl: -1.54, color: sand) on front of axle
+  q6: limb(long: 0.48, thick: 0.01, curl: -2.69, color: sand) on front of axle
+  q7: limb(long: 0.49, thick: 0.01, curl: -2.73, color: sand) on back of axle
+  q8: limb(long: 0.39, thick: 0.01, curl: -1.57, color: sand) on back of axle
+  q9: limb(long: 0.35, thick: 0.01, curl: -0.42, color: sand) on back of axle
+  q10: limb(long: 0.36, thick: 0.01, curl: 0.73, color: sand) on back of axle
+  q11: limb(long: 0.37, thick: 0.01, curl: -1.15, color: sand) on top of axle
+  qrima: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on front of qstay
+  qrimb: limb(long: 0.92, thick: 0.05, curl: -3, color: wine) on back of qstay
+  qlug: blob(long: 0.18, tall: 0.07, wide: 0.07, color: wine) on top of qstay
+  post: limb(long: 0.4, thick: 0.05, curl: 0, color: mustard) on top of body
+  spar: blob(long: 0.9, tall: 0.07, wide: 0.1, color: mustard) on top of post
+  saddle: blob(long: 0.32, tall: 0.09, wide: 0.16, color: ink) on top of spar
+  stem: blob(long: 0.07, tall: 0.14, wide: 0.07, color: mustard) on front of body
+  bar: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 2, color: ink) on stem
+  gear: blob(long: 0.18, tall: 0.18, wide: 0.12, color: wine) under body
+  arma: limb(long: 0.19, thick: 0.03, curl: 1.73, color: ink) on top of gear
+  armb: limb(long: 0.19, thick: 0.03, curl: -1.73, color: ink) on back of gear
+  peda: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of arma
+  pedb: blob(long: 0.13, tall: 0.05, wide: 0.14, color: sand) on top of armb
+  chaina: limb(long: 0.5, thick: 0.02, curl: 0.15, color: ink) on back of gear
+  chainb: limb(long: 0.5, thick: 0.02, curl: -0.15, color: ink) on back of gear
+  arms: limb(long: 0.2, thick: 0.04, curl: 0.5, count: 6, color: wine) on spar
+  cloth: blob(long: 0.7, tall: 1.35, wide: 0.05, color: cream) on top of arms
+  ribs: blob(long: 0.05, tall: 1.49, wide: 0.08, color: wine) on top of arms
+  lamp: eyes(size: 0.02, apart: 0.1) on front of stem
+}
+make g0 {
+  size: 3
+  gear: blob(long: 0.81, tall: 0.81, wide: 0.3, color: wine)
+  linka0: blob(long: 0.06, tall: 0.14, wide: 0.15, color: ink) on top of gear
+  linka1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka0
+  linka2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka1
+  linka3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka2
+  linka4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka3
+  linka5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka4
+  linka6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka5
+  linka7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka6
+  linka8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka7
+  linkb0: blob(long: 0.06, tall: 0.14, wide: 0.15, color: ink) under gear
+  linkb1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb0
+  linkb2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb1
+  linkb3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb2
+  linkb4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb3
+  linkb5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb4
+  linkb6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb5
+  linkb7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb6
+  linkb8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb7
+  stay: limb(long: 2.04, thick: 0.14, curl: 0.1, color: mustard) on back of gear
+  hub: blob(long: 0.36, tall: 0.36, wide: 0.45, color: ink) on top of stay
+  rstay: limb(long: 1.03, thick: 0.09, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 1.05, thick: 0.04, curl: 0.0, color: sand) on top of hub
+  r1: limb(long: 1.11, thick: 0.04, curl: 1.15, color: sand) on top of hub
+  r2: limb(long: 1.11, thick: 0.04, curl: 1.15, color: sand) on front of hub
+  r3: limb(long: 1.05, thick: 0.04, curl: -0.0, color: sand) on front of hub
+  r4: limb(long: 1.11, thick: 0.04, curl: -1.15, color: sand) on front of hub
+  r5: limb(long: 1.32, thick: 0.04, curl: -2.3, color: sand) on front of hub
+  r6: limb(long: 1.49, thick: 0.04, curl: -2.79, color: sand) on front of hub
+  r7: limb(long: 1.25, thick: 0.04, curl: -2.0, color: sand) on back of hub
+  r8: limb(long: 1.08, thick: 0.04, curl: -0.84, color: sand) on back of hub
+  r9: limb(long: 1.05, thick: 0.04, curl: 0.31, color: sand) on back of hub
+  r10: limb(long: 1.15, thick: 0.04, curl: 1.46, color: sand) on back of hub
+  r11: limb(long: 1.11, thick: 0.04, curl: -1.15, color: sand) on top of hub
+  rrima: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.54, tall: 0.21, wide: 0.21, color: wine) on top of rstay
+  post: limb(long: 2.85, thick: 0.15, curl: -0.4, color: mustard) on top of gear
+  tube: limb(long: 2.85, thick: 0.15, curl: 1.4, color: mustard) on front of gear
+  arma: limb(long: 0.81, thick: 0.11, curl: 0.0, color: ink) on top of gear
+  armb: blob(long: 0.11, tall: 0.81, wide: 0.11, color: ink) under gear
+  peda: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) on top of arma
+  pedb: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) under armb
+  bolt: eyes(size: 0.02, apart: 0.1) on front of gear
+}
+make g1 {
+  size: 3
+  gear: blob(long: 0.81, tall: 0.81, wide: 0.3, color: wine)
+  pole: limb(long: 3, thick: 0.01, curl: 0, color: sky) under gear
+  linka0: blob(long: 0.11, tall: 0.14, wide: 0.15, color: ink) on top of gear
+  linka1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka0
+  linka2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka1
+  linka3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka2
+  linka4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka3
+  linka5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka4
+  linka6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka5
+  linka7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka6
+  linka8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka7
+  linkb0: blob(long: 0.11, tall: 0.14, wide: 0.15, color: ink) under gear
+  linkb1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb0
+  linkb2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb1
+  linkb3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb2
+  linkb4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb3
+  linkb5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb4
+  linkb6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb5
+  linkb7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb6
+  linkb8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb7
+  stay: limb(long: 2.04, thick: 0.14, curl: 0.1, color: mustard) on back of gear
+  hub: blob(long: 0.36, tall: 0.36, wide: 0.45, color: ink) on top of stay
+  rstay: limb(long: 1.03, thick: 0.09, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 1.05, thick: 0.04, curl: 0.29, color: sand) on top of hub
+  r1: limb(long: 1.15, thick: 0.04, curl: 1.44, color: sand) on top of hub
+  r2: limb(long: 1.08, thick: 0.04, curl: 0.86, color: sand) on front of hub
+  r3: limb(long: 1.05, thick: 0.04, curl: -0.29, color: sand) on front of hub
+  r4: limb(long: 1.15, thick: 0.04, curl: -1.44, color: sand) on front of hub
+  r5: limb(long: 1.41, thick: 0.04, curl: -2.59, color: sand) on front of hub
+  r6: limb(long: 1.49, thick: 0.04, curl: -2.79, color: sand) on back of hub
+  r7: limb(long: 1.19, thick: 0.04, curl: -1.71, color: sand) on back of hub
+  r8: limb(long: 1.06, thick: 0.04, curl: -0.56, color: sand) on back of hub
+  r9: limb(long: 1.07, thick: 0.04, curl: 0.6, color: sand) on back of hub
+  r10: limb(long: 1.2, thick: 0.04, curl: 1.75, color: sand) on back of hub
+  r11: limb(long: 1.08, thick: 0.04, curl: -0.86, color: sand) on top of hub
+  rrima: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.54, tall: 0.21, wide: 0.21, color: wine) on top of rstay
+  post: limb(long: 2.85, thick: 0.15, curl: -0.4, color: mustard) on top of gear
+  tube: limb(long: 2.85, thick: 0.15, curl: 1.4, color: mustard) on front of gear
+  arma: limb(long: 0.92, thick: 0.11, curl: 1.73, color: ink) on top of gear
+  armb: limb(long: 0.92, thick: 0.11, curl: -1.73, color: ink) on back of gear
+  peda: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) on top of arma
+  pedb: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) on top of armb
+  bolt: eyes(size: 0.02, apart: 0.1) on front of gear
+}
+make g2 {
+  size: 3
+  gear: blob(long: 0.81, tall: 0.81, wide: 0.3, color: wine)
+  linka0: blob(long: 0.17, tall: 0.14, wide: 0.15, color: ink) on top of gear
+  linka1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka0
+  linka2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka1
+  linka3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka2
+  linka4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka3
+  linka5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka4
+  linka6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka5
+  linka7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka6
+  linka8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka7
+  linkb0: blob(long: 0.17, tall: 0.14, wide: 0.15, color: ink) under gear
+  linkb1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb0
+  linkb2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb1
+  linkb3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb2
+  linkb4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb3
+  linkb5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb4
+  linkb6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb5
+  linkb7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb6
+  linkb8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb7
+  stay: limb(long: 2.04, thick: 0.14, curl: 0.1, color: mustard) on back of gear
+  hub: blob(long: 0.36, tall: 0.36, wide: 0.45, color: ink) on top of stay
+  rstay: limb(long: 1.03, thick: 0.09, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 1.06, thick: 0.04, curl: 0.58, color: sand) on top of hub
+  r1: limb(long: 1.19, thick: 0.04, curl: 1.73, color: sand) on top of hub
+  r2: limb(long: 1.06, thick: 0.04, curl: 0.58, color: sand) on front of hub
+  r3: limb(long: 1.06, thick: 0.04, curl: -0.58, color: sand) on front of hub
+  r4: limb(long: 1.19, thick: 0.04, curl: -1.73, color: sand) on front of hub
+  r5: limb(long: 1.49, thick: 0.04, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 1.41, thick: 0.04, curl: -2.57, color: sand) on back of hub
+  r7: limb(long: 1.14, thick: 0.04, curl: -1.42, color: sand) on back of hub
+  r8: limb(long: 1.05, thick: 0.04, curl: -0.27, color: sand) on back of hub
+  r9: limb(long: 1.08, thick: 0.04, curl: 0.88, color: sand) on back of hub
+  r10: limb(long: 1.19, thick: 0.04, curl: -1.73, color: sand) on top of hub
+  r11: limb(long: 1.06, thick: 0.04, curl: -0.58, color: sand) on top of hub
+  rrima: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.54, tall: 0.21, wide: 0.21, color: wine) on top of rstay
+  post: limb(long: 2.85, thick: 0.15, curl: -0.4, color: mustard) on top of gear
+  tube: limb(long: 2.85, thick: 0.15, curl: 1.4, color: mustard) on front of gear
+  arma: limb(long: 0.81, thick: 0.11, curl: -0.0, color: ink) on front of gear
+  armb: limb(long: 0.81, thick: 0.11, curl: 0.0, color: ink) on back of gear
+  peda: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) on top of arma
+  pedb: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) on top of armb
+  bolt: eyes(size: 0.02, apart: 0.1) on front of gear
+}
+make g3 {
+  size: 3
+  gear: blob(long: 0.81, tall: 0.81, wide: 0.3, color: wine)
+  linka0: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on top of gear
+  linka1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka0
+  linka2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka1
+  linka3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka2
+  linka4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka3
+  linka5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka4
+  linka6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka5
+  linka7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linka6
+  linka8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linka7
+  linkb0: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) under gear
+  linkb1: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb0
+  linkb2: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb1
+  linkb3: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb2
+  linkb4: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb3
+  linkb5: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb4
+  linkb6: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb5
+  linkb7: blob(long: 0.22, tall: 0.14, wide: 0.15, color: cream) on back of linkb6
+  linkb8: blob(long: 0.22, tall: 0.14, wide: 0.15, color: ink) on back of linkb7
+  stay: limb(long: 2.04, thick: 0.14, curl: 0.1, color: mustard) on back of gear
+  hub: blob(long: 0.36, tall: 0.36, wide: 0.45, color: ink) on top of stay
+  rstay: limb(long: 1.03, thick: 0.09, curl: 0, color: mustard) on top of hub
+  r0: limb(long: 1.08, thick: 0.04, curl: 0.86, color: sand) on top of hub
+  r1: limb(long: 1.15, thick: 0.04, curl: 1.44, color: sand) on front of hub
+  r2: limb(long: 1.05, thick: 0.04, curl: 0.29, color: sand) on front of hub
+  r3: limb(long: 1.08, thick: 0.04, curl: -0.86, color: sand) on front of hub
+  r4: limb(long: 1.25, thick: 0.04, curl: -2.02, color: sand) on front of hub
+  r5: limb(long: 1.49, thick: 0.04, curl: -2.79, color: sand) on front of hub
+  r6: limb(long: 1.32, thick: 0.04, curl: -2.28, color: sand) on back of hub
+  r7: limb(long: 1.11, thick: 0.04, curl: -1.13, color: sand) on back of hub
+  r8: limb(long: 1.05, thick: 0.04, curl: 0.02, color: sand) on back of hub
+  r9: limb(long: 1.11, thick: 0.04, curl: 1.17, color: sand) on back of hub
+  r10: limb(long: 1.15, thick: 0.04, curl: -1.44, color: sand) on top of hub
+  r11: limb(long: 1.05, thick: 0.04, curl: -0.29, color: sand) on top of hub
+  rrima: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on front of rstay
+  rrimb: limb(long: 2.76, thick: 0.15, curl: -3, color: wine) on back of rstay
+  rlug: blob(long: 0.54, tall: 0.21, wide: 0.21, color: wine) on top of rstay
+  post: limb(long: 2.85, thick: 0.15, curl: -0.4, color: mustard) on top of gear
+  tube: limb(long: 2.85, thick: 0.15, curl: 1.4, color: mustard) on front of gear
+  arma: limb(long: 0.92, thick: 0.11, curl: -1.73, color: ink) on front of gear
+  armb: limb(long: 0.92, thick: 0.11, curl: -1.73, color: ink) on top of gear
+  peda: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) on top of arma
+  pedb: blob(long: 0.45, tall: 0.12, wide: 0.51, color: sand) on top of armb
+  bolt: eyes(size: 0.02, apart: 0.1) on front of gear
+}
+make bole { size: 2
+  body: limb(long: 3, thick: 0.6, curl: 0, color: wine) }
+make dot { size: 0.2
+  body: blob(long: 0.05, tall: 0.05, wide: 0.05, color: moss) }
+place hill {
+  sky: dawn
+  far: sea, headlands(1)
+  land: hill(grass: short)
+  wind: calm
+  oak: tree(kind: oak, age: 120) on crest
+  hero: rest0 left of oak
+  dot1: dot far left of oak
+  dot2: dot far left of dot1
+  t1: bole far left of dot2
+  dot3: dot far left of t1
+  t2: bole far left of dot3
+  dot4: dot far left of t2
+  t3: bole far left of dot4
+  s1: rest1 left of t1
+  s2: rest2 left of t2
+  s3: rest3 left of t3
+  a: closed far right of oak
+  dot5: dot far right of a
+  dot6: dot far right of dot5
+  b: half far right of dot6
+  c: nose far right of b
+  d: off far right of c
+  e1: dot far right of d
+  dot7: dot far right of e1
+  e2: dot far right of dot7
+  dot8: dot far right of e2
+  f1: flya far right of dot8
+  dot9: dot far right of f1
+  dot10: dot far right of dot9
+  f2: flyb far right of dot10
+  dot11: dot far right of f2
+  dot12: dot far right of dot11
+  f3: flyc far right of dot12
+  dot13: dot far right of f3
+  dot14: dot far right of dot13
+  f4: flyd far right of dot14
+  e3: dot far right of f4
+  dot15: dot far right of e3
+  dot16: dot far right of dot15
+  dot17: dot far right of dot16
+  dot18: dot far right of dot17
+  dot19: dot far right of dot18
+  big1: big far right of dot19
+  e4: dot far right of big1
+  dot20: dot far right of e4
+  dot21: dot far right of dot20
+  dot22: dot far right of dot21
+  dot23: dot far right of dot22
+  dot24: dot far right of dot23
+  g0: g0 far right of dot24
+  dot25: dot far right of g0
+  dot26: dot far right of dot25
+  g1: g1 far right of dot26
+  dot27: dot far right of g1
+  dot28: dot far right of dot27
+  g2: g2 far right of dot28
+  dot29: dot far right of g2
+  dot30: dot far right of dot29
+  g3: g3 far right of dot30
+  e5: dot far right of g3
+  p1: dot in front of f4
+  p2: dot in front of p1
+  p3: dot in front of p2
+  p4: dot in front of p3
+  p5: dot in front of p4
+  p6: dot in front of p5
+  q1: dot in front of e3
+  q2: dot in front of q1
+  q3: dot in front of q2
+  q4: dot in front of q3
+  q5: dot in front of q4
+  q6: dot in front of q5
+  v1: dot in front of big1
+  v2: dot in front of v1
+  v3: dot in front of v2
+  v4: dot in front of v3
+  v5: dot in front of v4
+  v6: dot in front of v5
+  v7: dot in front of v6
+  v8: dot in front of v7
+}
+shot s1 for 1s {
+  camera: close on hero
+  hero: watches e1
+  s1: watches e1
+  s2: watches e1
+  s3: watches e1
+  a: watches e1
+  b: watches e1
+  c: watches e1
+  d: watches e1
+  f1: watches e1
+  f2: watches e3
+  f3: watches p6
+  f4: watches q6
+  big1: watches e4
+  g0: watches e5
+  g1: watches e5
+  g2: watches e5
+  g3: watches e5
+  b: glides to e1
+}
+shot s2 for 1s {
+  camera: close on s1
+}
+shot s3 for 1s {
+  camera: close on s2
+}
+shot s4 for 1.2s {
+  camera: side on a
+  a: glides to b
+}
+shot s5 for 1s {
+  camera: close on b
+  b: glides to e1
+}
+shot s6 for 1s {
+  camera: close on c
+  c: glides to e1
+}
+shot s7 for 1s {
+  camera: close on d
+  d: glides to e1
+}
+shot s8 for 1s {
+  camera: medium on f1
+}
+shot s9 for 1s {
+  camera: medium on f2
+}
+shot s10 for 1s {
+  camera: medium on f3
+}
+shot s11 for 1s {
+  camera: medium on f4
+}
+shot s12 for 1s {
+  camera: close on g0
+}
+shot s13 for 1s {
+  camera: close on g1
+}
+shot s14 for 1s {
+  camera: close on g2
+}
+shot s15 for 3s {
+  camera: wide on big1
+  big1: glides to e4
+  at 1.5s big1: glides to v8
+}

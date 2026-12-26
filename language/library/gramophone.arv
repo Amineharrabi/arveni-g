@@ -1,0 +1,12 @@
+# Turn the crank and the record turns with it
+make gramophone(horn: mustard) {
+  base:   box(long: 0.5, tall: 0.2, wide: 0.5, of: wood)
+  plate:  disc(size: 0.42, thick: 0.03, color: ink) on top of base
+  label:  disc(size: 0.14, thick: 0.01, color: coral) on top of plate
+  crank:  bar(long: 0.14, thick: 0.025, facing: right, of: metal) on right of base
+  handle: bar(long: 0.12, thick: 0.03, facing: up, of: wood) on right of crank
+  post:   bar(long: 0.34, thick: 0.05, of: metal) on back of base, 0.2 above base
+  horn:   spun(outline: "0.36 0.62, 0.22 0.5, 0.1 0.28, 0.03 0", lean: 50, color: horn) on top of post
+  crank:  turns on base, drives plate 1.5 times
+  plate:  turns on base
+}

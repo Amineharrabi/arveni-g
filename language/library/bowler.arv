@@ -1,0 +1,7 @@
+# A hat. Put it on someone, or let the wind have it
+make bowler(felt: ink, band: cream) {
+  moves: tumbles
+  brim:  spun(outline: "0.22 0.004, 0.3 -0.002, 0.375 0.006", curl: 0.055, of: felt, color: felt)
+  crown: spun(outline: "0 0.27, 0.12 0.262, 0.2 0.215, 0.232 0.12, 0.232 0", of: felt, color: felt) in middle of brim
+  band:  spun(outline: "0.247 0.085, 0.249 0.045, 0.249 0.008", of: felt, color: band) in middle of brim
+}

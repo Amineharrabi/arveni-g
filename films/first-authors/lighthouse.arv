@@ -1,0 +1,48 @@
+film "The Far Hello" { seed: 11 }
+
+make crumb {
+  moves: glides
+  size:  0.7
+  body:  blob(long: 0.7, tall: 0.6, wide: 0.6, color: mint)
+  shell: spiral(size: 0.4, turns: 1.5, color: plum) on top of body
+  eyes:  stalks(long: 0.3, eye: 0.1) on front of body
+  mouth: mouth(wide: 0.15) on front of body
+}
+
+place crest_hill {
+  sky:   dusk(clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(grass: long, flowers: some)
+  wind:  breeze(0.1)
+  oak:   tree(kind: birch, age: 40) far right of pal
+  pal:   octopus(skin: coral) on crest
+  dot:   crumb far left of pal
+}
+
+shot apart for 5s {
+  camera: wide on pal
+  wind: calm
+  dot: dozes
+  at 0.5s title: "The Far Hello" in sky, arrives word by word
+  at 3s pal: watches dot
+}
+
+shot wave for 5s {
+  camera: close on dot and pal
+  at 0.5s dot: wakes
+  at 1.5s pal: waves at dot
+  at 3s dot: watches pal
+}
+
+shot brave for 7s {
+  camera: side on dot
+  at 0.5s dot: watches pal
+  at 1.5s dot: glides to pal
+}
+
+shot hello for 5s {
+  camera: close on dot and pal
+  at 0.5s pal: smiles
+  at 1.5s dot: smiles
+  at 3.5s pal: watches viewer
+}

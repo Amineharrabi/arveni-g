@@ -1,0 +1,30 @@
+# A make block can say what is different each time it is used
+film "Lanterns"
+make lantern(glow: mustard, height: 0.6, size: small) {
+  size:  small 0.8, big 1.6
+  base:  disc(size: 0.3, thick: 0.05, of: metal)
+  pole:  bar(long: height, of: wood) on top of base
+  shade: spun(outline: "0.05 0.3, 0.2 0.2, 0.22 0", of: light, color: glow) on top of pole
+}
+make bowler { moves: tumbles
+  brim: disc(size: 0.8, thick: 0.02, of: cloth) }
+place yard {
+  a: lantern
+  b: lantern(glow: teal, size: big) right of a
+  c: lantern(height: 1.2) left of a
+  d: lantern(glow: mustard) behind a
+  pip: octopus(skin: plum)
+  hat: bowler(size: 0.5) on pip
+}
+shot one for 2s { hat: lifts }
+#= place.things.0.make "lantern"
+#= place.things.1.make "lantern(glow: teal, size: big)"
+#= place.things.2.make "lantern(height: 1.2)"
+#= place.things.3.make "lantern"
+#= place.things.4.make "octopus(skin: plum)"
+#= place.things.5.make "bowler(size: 0.5)"
+#= makes.0.name "lantern"
+#= makes.0.size 0.8
+#= makes.0.parts.1.long 0.6
+#= makes.1.name "bowler"
+#= makes.1.parts.0.shape "disc"

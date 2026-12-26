@@ -1,0 +1,26 @@
+[package]
+name = "g-cli"
+description = "The g command: check, still, render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "g"
+path = "src/main.rs"
+
+[dependencies]
+arveni.workspace = true
+g-core.workspace = true
+g-world.workspace = true
+g-render.workspace = true
+g-sound.workspace = true
+g-look-gouache.workspace = true
+g-look-vector.workspace = true
+g-look-paper.workspace = true
+g-look-shadow.workspace = true
+g-look-ink.workspace = true
+g-look-chalk.workspace = true
+g-look-woodcut.workspace = true
+g-look-stitch.workspace = true
+png = "0.18"

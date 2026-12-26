@@ -1,0 +1,21 @@
+film "Hat trouble"
+place hill {
+  pip: octopus
+  dot: octopus beside pip
+  hat: bowler on pip
+  cap: bowler on dot
+}
+shot a for 6s {
+  dot: chases hat
+  at 1s dot: catches hat
+  at 2s dot: gives hat to pip
+  at 3s pip: gives hat to dot
+  at 4s hat: tumbles
+  at 5s pip: gives hat to pip
+}
+#! 9: loose
+#! 10: loose
+#! 11: dot
+#! 12: cap
+#! 13: lifts
+#! 14: itself

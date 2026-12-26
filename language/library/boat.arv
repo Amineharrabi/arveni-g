@@ -1,0 +1,10 @@
+# One sail and room for one
+make boat(sail: snow, hull: coral) {
+  size:  1.4
+  hull:  blob(long: 1.5, tall: 0.5, wide: 0.62, color: hull)
+  deck:  box(long: 1.1, tall: 0.06, wide: 0.44, round: 0.4, of: wood) 0.2 above hull
+  mast:  bar(long: 1.35, thick: 0.045, of: wood) on top of deck
+  yard:  bar(long: 0.95, thick: 0.03, facing: back, of: wood) on back of mast, 0.42 below mast
+  sail:  box(long: 0.8, tall: 0.86, wide: 0.012, of: cloth, color: sail) 0.42 behind mast, 0.03 above mast
+  flag:  box(long: 0.2, tall: 0.1, wide: 0.01, of: cloth, color: hull) on back of top of mast
+}

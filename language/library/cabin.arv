@@ -1,0 +1,10 @@
+# One room, one window, and a roof that is too big for it
+make cabin(roof: wine) {
+  size:    2
+  walls:   box(long: 1, tall: 0.7, wide: 1.2, round: 0.04, of: wood, color: cream)
+  roof:    box(long: 0.86, tall: 0.06, wide: 1.5, round: 0.2, of: wood, color: roof, lean: 40) on top of walls, 0.3 in front of walls
+  back:    box(long: 0.86, tall: 0.06, wide: 1.5, round: 0.2, of: wood, color: roof, lean: -40) on top of walls, 0.3 behind walls
+  door:    box(long: 0.04, tall: 0.5, wide: 0.28, of: wood, color: roof) on front of walls, 0.28 left of walls, 0.1 below walls
+  window:  box(long: 0.03, tall: 0.24, wide: 0.28, of: light) on front of walls, 0.26 right of walls, 0.04 above walls
+  chimney: box(long: 0.16, tall: 0.5, wide: 0.16, of: stone) 0.72 above walls, 0.3 behind walls, 0.35 right of walls
+}

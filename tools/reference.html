@@ -1,0 +1,17 @@
+<!doctype html>
+<script type="module">
+// The prototype's random numbers, saved so G can prove it grows the same worlds.
+import { rng, hash, noise, fbm, spline } from '/engine/core.js';
+const post = (path, body) => fetch(path, { method: 'POST', body });
+try {
+  const seeds = [0, 1, 2, 7, 11, 42, 1234, 65537, 999999, -3], streams = seeds.map((seed) => { const r = rng(seed); return { seed, values: Array.from({ length: 64 }, r) }; });
+  const r = rng(99), spread = (k) => (r() - 0.5) * k;
+  const hashes = Array.from({ length: 200 }, () => { const i = Math.floor(spread(20000)), j = Math.floor(spread(20000)); return [i, j, hash(i, j)]; });
+  const noises = Array.from({ length: 300 }, () => { const p = [spread(400), spread(400), spread(400)]; return [...p, noise(...p), fbm(...p)]; });
+  noises.push([3, -4, 5, noise(3, -4, 5), fbm(3, -4, 5)], [0, 0, 0, noise(0), fbm(0)]); // exactly on the lattice
+  const line = Array.from({ length: 6 }, () => [spread(4), spread(4), spread(4)]);
+  const splines = Array.from({ length: 41 }, (_, i) => [i / 40, ...spline(line, i / 40)]);
+  await post('/score', JSON.stringify({ streams, hashes, noises, line, splines }));
+  await post('/done', '');
+} catch (e) { await post('/fail', `${e.stack ?? e}`); }
+</script>

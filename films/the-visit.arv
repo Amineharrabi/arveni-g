@@ -1,0 +1,61 @@
+# The sun comes up and nobody else is awake to see it. So Pip walks all the way over to Nell.
+film "The Visit" { seed: 12 }
+
+# Nell: old, tall, and very fond of sleeping
+make shellback {
+  size:  1.2
+  body:  slug(long: 1.6, thick: 0.22, lift: 0.8, color: mint)
+  shell: spiral(size: 0.95, turns: 2, color: plum) on top of body
+  eyes:  eyes(size: 0.13) on front of body
+  mouth: mouth(wide: 0.2) on front of body
+  legs:  limb(long: 0.3, thick: 0.15, count: 6) under body
+}
+
+place morning_hill {
+  sky:   dawn(sun: low, clouds: few)
+  far:   sea, headlands(2)
+  land:  hill(flowers: many)
+  wind:  breeze(0.15)
+  birch: tree(kind: birch, age: 45) on crest
+  pip:   octopus under birch
+  hat:   bowler(felt: wine) on pip
+  nell:  shellback far right of pip
+}
+
+shot sunrise for 5s {
+  camera: wide on birch, drifts toward pip
+  pip:    watches sky
+  nell:   dozes
+  at 0.8s title: "The Visit" in sky
+}
+
+shot alone for 5s {
+  camera: medium on pip, drifts toward nell
+  at 0.6s pip: smiles
+  at 1.8s pip: watches nell
+  at 2.6s pip: waves at nell
+}
+
+shot over for 6s {
+  camera: side on pip
+  at 0.4s pip: glides to nell
+}
+
+shot awake for 5.5s {
+  camera: close on nell and pip
+  at 1.0s nell: wakes, watches pip
+  at 2.4s nell: smiles
+  at 3.2s pip:  smiles
+}
+
+shot hat for 5.5s {
+  camera: close on nell and pip
+  at 0.5s pip:  gives hat to nell
+  at 3.6s nell: smiles
+}
+
+shot together for 5s {
+  camera: wide on pip and nell
+  at 0.4s nell: watches sky
+  at 1.2s pip:  watches sky
+}

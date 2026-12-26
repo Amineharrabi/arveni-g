@@ -1,0 +1,23 @@
+film "Places"
+place hill {
+  sky: night(moon: crescent, stars: none, clouds: many)
+  land: hill(grass: short, flowers: many)
+  far: sea
+  a: tree(kind: birch, age: 200) on crest
+  b: tree behind a
+  c: octopus beside b
+  d: octopus under a
+  e: octopus on d
+}
+shot a for 1s { }
+#= place.sky {"time": "night", "low": false, "moon": "crescent", "clouds": "many", "stars": "none"}
+#= place.long_grass false
+#= place.flowers "many"
+#= place.sea true
+#= place.headlands 0
+#= place.things.0.species "birch"
+#= place.things.0.age 200
+#= place.things.1.at ["behind", "a"]
+#= place.things.2.at ["beside", "b"]
+#= place.things.3.at ["under", "a"]
+#= place.things.4.at ["on", "d"]

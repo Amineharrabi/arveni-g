@@ -1,0 +1,28 @@
+# Going to somebody has one word, a small one after it, and a goal
+film "Walks"
+place hill {
+  oak: tree
+  pip: octopus under oak
+  dot: octopus
+  hat: bowler on pip
+}
+shot a for 4s {
+  pip: walks to dot
+  pip: glides dot
+  pip: glides to pip
+  pip: glides to sky
+  pip: glides
+  pip: glide to dot
+  hat: glides to dot
+  oak: glides to pip
+  pip: glides to dot slowly
+}
+#! 10: Did you mean "glides"?
+#! 11: glides to dot
+#! 12: itself
+#! 13: sky
+#! 14: what
+#! 15: Did you mean "glides"?
+#! 16: lifts
+#! 17: wind
+#! 18: slowly

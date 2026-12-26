@@ -1,0 +1,14 @@
+# Four wheels and two seats. The road is optional
+make car(paint: mint) {
+  size:   1.3
+  body:   box(long: 1.5, tall: 0.32, wide: 0.7, round: 0.5, of: metal, color: paint)
+  cabin:  box(long: 0.7, tall: 0.3, wide: 0.58, round: 0.25, of: glass, color: sky) 0.28 above body, 0.1 behind body
+  roof:   box(long: 0.74, tall: 0.07, wide: 0.62, round: 0.6, of: metal, color: paint) 0.16 above cabin
+  axles:  bar(long: 0.66, thick: 0.04, facing: left, of: metal) 0.45 in front of body, 0.14 below body
+  axle:   bar(long: 0.66, thick: 0.04, facing: left, of: metal) 0.45 behind body, 0.14 below body
+  front:  disc(size: 0.36, thick: 0.13, facing: left, color: ink) on both sides of axles
+  back:   disc(size: 0.36, thick: 0.13, facing: left, color: ink) on both sides of axle
+  lights: disc(size: 0.13, thick: 0.03, facing: front, of: light) on front of body, 0.22 left of body, on both sides
+  front:  turns
+  back:   turns
+}

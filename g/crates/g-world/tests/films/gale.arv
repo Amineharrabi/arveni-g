@@ -1,0 +1,52 @@
+# A hat that nobody catches, one that is caught and given away, and a tall picture
+film "Gale" {
+  seed: 31
+  size: 1080x1920
+}
+make beetle {
+  moves: hops
+  size: 0.6
+  body: blob(long: 0.9, tall: 0.45, wide: 0.7, color: wine)
+  eyes: eyes(size: 0.1, apart: 0.9) on front of body
+  legs: limb(long: 0.3, thick: 0.04, curl: 0.8, count: 6, color: ink) under body
+  horn: limb(long: 0.35, thick: 0.06, curl: -1.2, color: ink) on front of body
+}
+place bluff {
+  sky: dusk
+  far: sea, headlands(1)
+  wind: breeze(0.6)
+  oak: tree(age: 100) on crest
+  pip: octopus(skin: plum) beside oak
+  hat: bowler(felt: mustard) on pip
+  cap: bowler on oak
+  bug: beetle in front of pip
+}
+shot calm for 3s {
+  camera: medium on pip
+  pip: watches viewer
+  at 0.8s title: "A big gale" in sky, arrives word by word
+  at 1.8s wind: gust(0.9) for 2s
+}
+shot off for 4s {
+  camera: medium on pip, drifts toward hat
+  at 0.5s hat: lifts off
+  at 0.8s pip: startled, watches hat
+  at 1.5s hat: tumbles downwind
+}
+shot run for 6s {
+  camera: side on pip
+  pip: chases hat
+  at 3s pip: leaps, catches hat
+  at 5s pip: wears hat
+}
+shot bug for 5s {
+  camera: side on bug
+  bug: glides to pip
+  at 3.6s bug: watches pip
+  pip: watches bug
+}
+shot end for 3s {
+  camera: wide on oak
+  at 0.4s cap: lifts off
+  at 1s cap: tumbles downwind
+}

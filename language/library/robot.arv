@@ -1,0 +1,16 @@
+# Rolls where you send it and means well
+make robot(coat: teal) {
+  body:   box(long: 0.42, tall: 0.6, wide: 0.52, round: 0.25, of: metal, color: coat)
+  neck:   bar(long: 0.12, thick: 0.12, of: metal) on top of body
+  head:   box(long: 0.4, tall: 0.34, wide: 0.5, round: 0.3, of: metal, color: coat) on top of neck
+  eyes:   eyes(kind: hollow) on front of head
+  mouth:  mouth(kind: line) on front of head
+  aerial: bar(long: 0.26, thick: 0.016, of: metal) on top of head
+  light:  ball(size: 0.08, of: light, color: coral) on top of aerial
+  axle:   bar(long: 0.5, thick: 0.04, facing: left, of: metal) 0.32 below body
+  wheels: disc(size: 0.36, thick: 0.1, facing: left, color: ink) on both sides of axle
+  arms:   bar(long: 0.5, thick: 0.06, facing: down, of: metal) on both sides of body, 0.02 below body
+  head:   swivels on body
+  wheels: turns
+  arms:   hinges on body from 0 to 70
+}

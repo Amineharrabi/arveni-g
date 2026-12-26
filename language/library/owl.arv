@@ -1,0 +1,9 @@
+# All eyes, at any hour
+make owl(coat: wine) {
+  moves: hops
+  size:  0.7
+  body:  spun(outline: "0 0.98, 0.24 0.94, 0.36 0.78, 0.33 0.6, 0.4 0.36, 0.33 0.1, 0.18 0", color: coat)
+  ears:  limb(long: 0.18, thick: 0.08, curl: -0.4, count: 2, color: coat) on top of body
+  eyes:  eyes(kind: hollow, size: 0.2) on front of body
+  beak:  limb(long: 0.1, thick: 0.05, curl: 1, color: mustard) on front of body
+}

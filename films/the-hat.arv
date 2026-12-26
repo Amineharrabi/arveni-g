@@ -1,0 +1,45 @@
+# The Hat
+# Nothing in this file says how the film should be drawn.
+# The look is chosen when you render it.
+
+film "The Hat" {
+  size: 1920x1080
+  fps: 24
+  seed: 11
+}
+
+place hill_by_the_sea {
+  sky:  dusk(sun: low, clouds: few)
+  far:  sea, headlands(3)
+  land: hill(grass: long, flowers: some)
+  wind: breeze(0.35)
+
+  oak:  tree(kind: oak, age: 60) on crest
+  pip:  octopus(size: small, skin: coral) under oak
+  hat:  bowler(felt: ink, band: cream) on pip
+}
+
+shot wide for 5.5s {
+  camera: wide on oak, drifts toward pip
+  pip:    dozes
+  at 0.8s title: "The Hat" in sky, arrives letter by letter
+  at 4.2s wind:  gust(0.7) for 1.6s
+}
+
+shot theft for 5s {
+  camera: close on pip
+  pip:    dozes
+  at 1.0s wind: gust(1.0) for 2.6s
+  at 1.7s hat:  lifts off, tumbles downwind
+  at 2.0s pip:  wakes, startled
+  at 2.9s pip:  watches hat
+}
+
+shot chase for 7.5s {
+  camera: side on pip
+  wind:   gust(0.8)
+  hat:    tumbles downwind
+  pip:    chases hat
+  at 4.2s pip: leaps, catches hat
+  at 5.6s pip: wears hat
+}

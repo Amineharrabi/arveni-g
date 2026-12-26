@@ -1,0 +1,28 @@
+film "More parts"
+make bird {
+  size: 9
+  body: blob(tall: 0)
+  neck: limb on neck
+  head: blob on top of tail
+  tail: limb(curl: 4, colour: red) on back of body
+  beak: spirall on front of head
+  wing: limb(color: rad) beside body
+  eyes: eyes(size: big) on front of body
+}
+make rock { }
+place hill { a: bird }
+shot a for 2s {
+  a: chases a
+}
+#! 3: 3
+#! 4: 0.05
+#! 5: itself
+#! 6: tail
+#! 7: 3
+#! 7: color
+#! 8: Did you mean "spiral"?
+#! 9: Did you mean "red"?
+#! 9: on
+#! 10: 0.5
+#! 12: body
+#! 15: arms

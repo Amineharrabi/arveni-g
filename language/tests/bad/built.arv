@@ -1,0 +1,31 @@
+film "Built wrong"
+make cart {
+  bed:    box(long: 1, tall: 0.1, wide: 0.5, of: wood)
+  wheel:  disc(size: 0.4, facing: left) below bed
+  axle:   bar near bed
+  pole:   bar on front of bedd
+  rope:   bar from pole
+  handle: box from pole to bed
+  bell:   ball(of: gold) on top of pole
+  strap:  band on bed
+  hook:   ball 0.2 on top of bed
+  wheel:  turns, drives bell
+  flag:   turns on pole
+}
+place hill { c: cart }
+shot a for 2s {
+  c: opens wheel
+  at 1s c: smiles
+}
+#! 4: distance
+#! 5: near
+#! 6: bed
+#! 7: to
+#! 8: only a bar
+#! 9: metal
+#! 10: around
+#! 11: above
+#! 12: joint
+#! 13: flag
+#! 17: hinged
+#! 18: no mouth, eyes or stalks
